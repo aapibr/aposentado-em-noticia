@@ -4,5 +4,6 @@ Edições digitais do jornal da AAPIBR (Associação dos Aposentados, Pensionist
 
 - `index.html`: página inicial com a lista de edições
 - `214/`: edição 214 (outubro e novembro de 2026), com `edicao-214.pdf`
+- `215/`: edição 215 (dezembro de 2026), com `edicao-215.pdf`
 
 Nova edição: criar a pasta com o número (ex.: `215/`) e acrescentar o bloco dela no `index.html` da raiz.

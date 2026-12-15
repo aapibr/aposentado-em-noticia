@@ -1,0 +1,739 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aposentado em Notícia | Edição 215 | Dezembro de 2026</title>
+<meta name="description" content="Jornal oficial da AAPIBR, Associação dos Aposentados, Pensionistas e Idosos de Bauru e Região. Edição 215, dezembro de 2026.">
+<meta property="og:title" content="Aposentado em Notícia | Edição 215">
+<meta property="og:description" content="Salão da Associação ganha teto novo durante o recesso de fim de ano. Leia a edição de dezembro de 2026.">
+<meta property="og:image" content="img/salao.jpg">
+<meta name="theme-color" content="#2d4f63">
+<style>
+@font-face{font-family:"Literata";src:url(fonts/literata.woff2) format("woff2");font-weight:200 900;font-style:normal;font-display:swap}
+@font-face{font-family:"Literata";src:url(fonts/literata-italic.woff2) format("woff2");font-weight:200 900;font-style:italic;font-display:swap}
+@font-face{font-family:"Montserrat";src:url(fonts/montserrat.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+
+:root{
+  --azul-escuro:#2d4f63;
+  --azul:#2a64a8;
+  --azul-claro:#7cc8ec;
+  --papel:#f4f1ea;
+  --tinta:#1d2429;
+  --cinza:#5b6670;
+  --linha:#d9d3c5;
+  --destaque:#e6f1f7;
+  --creme:#f7f2de;
+  --serif:"Literata","Palatino Linotype",Palatino,Georgia,serif;
+  --sans:"Montserrat","Segoe UI",Roboto,Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{font-size:19px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--papel);color:var(--tinta);font-family:var(--serif);line-height:1.62}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--azul)}
+.jornal{max-width:680px;margin:0 auto;background:#fff;min-height:100vh;box-shadow:0 0 0 1px var(--linha)}
+
+/* barra de leitura */
+.barra{position:sticky;top:0;z-index:10;display:flex;align-items:center;justify-content:space-between;gap:.5rem;
+  background:var(--azul-escuro);color:#fff;padding:.45rem .8rem;font-family:var(--sans);font-size:.72rem}
+.barra a{color:#fff;text-decoration:none;font-weight:600}
+.fonte{display:flex;gap:.35rem}
+.fonte button{font-family:var(--sans);font-weight:800;background:#fff;color:var(--azul-escuro);border:0;border-radius:6px;
+  min-width:44px;min-height:36px;font-size:.8rem;cursor:pointer}
+
+/* cabeçalho */
+.cabecalho img{width:100%}
+.edicao{font-family:var(--sans);font-size:.68rem;font-weight:600;color:#fff;background:#8c8c8c;padding:.4rem .9rem;letter-spacing:.02em}
+
+/* sumário */
+.sumario{padding:1rem 1.1rem 1.2rem;border-bottom:6px solid var(--papel)}
+.sumario h2{font-family:var(--sans);font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;color:var(--cinza);margin:0 0 .6rem}
+.sumario ol{list-style:none;margin:0;padding:0}
+.sumario li{border-top:1px solid var(--linha)}
+.sumario a{display:flex;gap:.7rem;align-items:baseline;padding:.6rem 0;text-decoration:none;color:var(--tinta);font-family:var(--sans);font-weight:600;font-size:.86rem;line-height:1.3}
+.sumario a span{color:var(--azul);font-weight:800;font-size:.7rem;min-width:5.6rem;text-transform:uppercase;letter-spacing:.06em}
+
+/* matérias */
+article,.bloco{padding:1.5rem 1.1rem 1.8rem;border-bottom:6px solid var(--papel)}
+.retranca{display:inline-block;font-family:var(--sans);font-weight:800;font-size:.64rem;letter-spacing:.14em;text-transform:uppercase;
+  color:#fff;background:var(--azul);padding:.25rem .55rem;border-radius:3px;margin-bottom:.7rem}
+h1,h2.titulo{font-family:var(--sans);font-weight:800;line-height:1.18;color:var(--azul-escuro);margin:0 0 .8rem}
+h1{font-size:1.6rem}
+h2.titulo{font-size:1.32rem}
+.linha-fina{font-style:italic;color:var(--cinza);margin:-.3rem 0 1rem;font-size:.95rem}
+figure{margin:0 -1.1rem 1.1rem}
+figure.inteira{margin-left:0;margin-right:0}
+figcaption{font-family:var(--sans);font-size:.62rem;color:var(--cinza);padding:.35rem 1.1rem 0}
+p{margin:0 0 .9rem}
+.capitular::first-letter{float:left;font-family:var(--sans);font-weight:800;color:var(--azul-escuro);font-size:3.3em;line-height:.85;margin:.08em .1em 0 0}
+
+.anote{background:var(--destaque);border-left:5px solid var(--azul-escuro);padding:.9rem 1rem;margin:1.1rem 0;border-radius:0 6px 6px 0}
+.anote h3{font-family:var(--sans);font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;margin:0 0 .5rem;color:var(--azul-escuro)}
+.anote dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:.3rem .8rem;font-size:.92rem}
+.anote dt{font-family:var(--sans);font-weight:800;font-size:.75rem;color:var(--azul-escuro);padding-top:.2rem}
+.anote dd{margin:0}
+.anote ul{margin:0;padding-left:1.1rem}
+
+.botao{display:flex;align-items:center;justify-content:center;gap:.5rem;font-family:var(--sans);font-weight:800;font-size:.9rem;
+  text-decoration:none;color:#fff;background:#1f8f4e;border-radius:10px;padding:.85rem 1rem;margin:.6rem 0;min-height:52px;text-align:center}
+.botao.tel{background:var(--azul-escuro)}
+.botoes{display:grid;grid-template-columns:1fr 1fr;gap:.5rem}
+.botoes .botao{margin:0;font-size:.8rem}
+
+/* presidente */
+.presidente{background:var(--creme)}
+.assinatura{display:flex;gap:.9rem;align-items:center;margin:0 0 1.1rem}
+.assinatura img{width:92px;height:92px;object-fit:cover;border-radius:50%;border:3px solid #fff;box-shadow:0 1px 4px rgba(0,0,0,.2)}
+.assinatura .nome{font-family:var(--sans);font-weight:800;color:var(--azul-escuro);font-size:.9rem;line-height:1.25}
+.assinatura .cargo{font-family:var(--sans);font-size:.7rem;color:var(--cinza)}
+.fecho{font-style:italic;font-weight:600}
+
+/* galeria */
+.galeria{display:grid;grid-template-columns:1fr 1fr;gap:4px;margin:0 -1.1rem 1.1rem}
+.galeria img{width:100%;height:100%;aspect-ratio:1/1;object-fit:cover}
+.galeria img.larga{grid-column:1 / -1;aspect-ratio:16/8}
+
+/* receita */
+.receita{background:var(--creme)}
+.receita h3{font-family:var(--sans);font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;color:var(--azul-escuro);margin:1rem 0 .4rem}
+.receita ul{padding-left:1.2rem;margin:0 0 .8rem}
+
+/* pagamentos */
+.consulta{display:grid;grid-template-columns:repeat(5,1fr);gap:.4rem;margin:.6rem 0 1rem}
+.consulta button{font-family:var(--sans);font-weight:800;font-size:1.1rem;min-height:52px;border:2px solid var(--azul-escuro);
+  background:#fff;color:var(--azul-escuro);border-radius:8px;cursor:pointer}
+.consulta button[aria-pressed="true"]{background:var(--azul-escuro);color:#fff}
+.resultado{min-height:3rem;background:var(--destaque);border-radius:8px;padding:.8rem 1rem;font-size:.95rem;margin-bottom:1.2rem}
+.resultado strong{font-family:var(--sans)}
+table{width:100%;border-collapse:collapse;font-family:var(--sans);font-size:.8rem;margin:0 0 1.2rem}
+caption{text-align:left;font-weight:800;color:var(--azul-escuro);padding:.4rem 0;font-size:.78rem}
+th,td{border-bottom:1px solid var(--linha);padding:.5rem .4rem;text-align:center}
+th{background:var(--azul-escuro);color:#fff;font-weight:600}
+tbody tr:nth-child(even){background:#f7f7f4}
+
+/* benefícios */
+details{border:1px solid var(--linha);border-radius:8px;margin:.6rem 0;background:#fff}
+summary{font-family:var(--sans);font-weight:800;font-size:.86rem;color:var(--azul-escuro);padding:.9rem 1rem;cursor:pointer;min-height:52px}
+details[open] summary{border-bottom:1px solid var(--linha)}
+.det{padding:.4rem 1rem .9rem;font-size:.92rem}
+.busca{width:100%;font-size:1rem;padding:.8rem .9rem;border:2px solid var(--linha);border-radius:8px;font-family:var(--sans);margin:.3rem 0 .6rem}
+.convenios{list-style:none;padding:0;margin:0}
+.convenios li{padding:.6rem 0;border-bottom:1px solid var(--linha);font-size:.9rem;line-height:1.35}
+.convenios li b{display:block;font-family:var(--sans);font-size:.8rem;font-weight:600;margin-bottom:.2rem}
+.convenios a{display:inline-block;margin:.15rem .5rem .15rem 0;padding:.25rem .55rem;border:1px solid var(--azul);border-radius:6px;text-decoration:none;font-family:var(--sans);font-size:.8rem;font-weight:600}
+
+/* anúncios */
+.anuncio{padding:1.1rem 1.1rem 1.4rem;border-bottom:6px solid var(--papel);background:#fafafa}
+.anuncio .selo{font-family:var(--sans);font-size:.58rem;letter-spacing:.14em;text-transform:uppercase;color:var(--cinza);margin-bottom:.4rem}
+.anuncio img{border-radius:6px}
+
+.sorteio .fotos{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:0 0 1rem}
+.sorteio .fotos figure{margin:0}
+.sorteio .fotos figcaption{padding:.3rem 0 0;font-size:.62rem;font-weight:600}
+.ganhadores{font-family:var(--sans);font-weight:800;color:var(--azul-escuro);font-size:.9rem;line-height:1.4;margin:0 0 .9rem}
+
+.expediente{font-family:var(--sans);font-size:.66rem;line-height:1.55;color:var(--cinza);padding:1.4rem 1.1rem 2.4rem;background:#eef0f1}
+.expediente img{width:150px;margin-bottom:.8rem}
+.expediente p{margin:0 0 .6rem}
+.topo{display:block;text-align:center;font-family:var(--sans);font-weight:800;font-size:.75rem;padding:1rem;text-decoration:none}
+
+@media (min-width:700px){ body{padding:1rem 0} }
+/* computador */
+@media (min-width:1000px){
+  html{font-size:20px}
+  body{padding:1.2rem 0}
+  .jornal{max-width:1180px;border-radius:4px;overflow:visible}
+  .conteudo{display:grid;grid-template-columns:minmax(0,1fr) 330px}
+  .conteudo>*{grid-column:1}
+  .conteudo>article,.conteudo>.bloco,.conteudo>.anuncio{padding-left:3rem;padding-right:3rem}
+  .conteudo>article>*,.conteudo>.bloco>*{max-width:40rem}
+  .conteudo figure,.conteudo .galeria{margin-left:0;margin-right:0;max-width:none!important}
+  .conteudo figcaption{padding-left:0}
+  .sumario{grid-column:2;grid-row:1 / span 40;align-self:start;position:sticky;top:3.2rem;
+    border-left:1px solid var(--linha);border-bottom:0;padding:1.4rem 1.4rem}
+  .sumario a{flex-direction:column;gap:.15rem;font-size:.8rem}
+  .sumario a span{min-width:0;font-size:.62rem}
+  .anuncio{text-align:center}
+  .anuncio img{max-width:520px;margin:0 auto}
+  .anuncio .botao,.anuncio .botoes{max-width:520px;margin-left:auto;margin-right:auto}
+  .anuncio p{max-width:520px;margin-left:auto;margin-right:auto;text-align:left}
+  h1{font-size:2.1rem}
+  h2.titulo{font-size:1.6rem}
+  .botoes{max-width:32rem}
+  .botao{max-width:32rem}
+  .expediente{padding-left:3rem;padding-right:3rem;columns:2;column-gap:2.5rem}
+  .expediente img,.expediente .topo{column-span:all}
+}
+
+
+@media print{
+  @page{size:108mm 192mm;margin:0}
+  html{font-size:13px}
+  body{background:#fff}
+  .jornal{box-shadow:none;max-width:none}
+  .barra,.consulta,.resultado,.busca,.topo,.so-tela{display:none!important}
+  details{border:0}
+  details .det{display:block!important}
+  summary{padding:.4rem 0}
+  article,.bloco,.anuncio{break-before:page;border-bottom:0}
+  #termas{break-before:auto}
+  .botao,.botoes{display:none}
+  .anote,figure{break-inside:auto}
+  .sumario{border-bottom:0}
+  table,.assinatura,.convenios li,img{break-inside:avoid}
+  a{text-decoration:none}
+}
+
+/* acréscimos da edição 215 */
+h3.inter{font-family:var(--sans);font-weight:800;font-size:.95rem;color:var(--azul-escuro);margin:1.3rem 0 .5rem}
+.credito{font-family:var(--sans);font-size:.62rem;color:var(--cinza);margin-top:-.7rem}
+.mural + .credito{margin-top:.2rem}
+.quadro{background:var(--destaque);border-radius:8px;padding:1rem 1rem .3rem;margin:1.4rem 0 1.2rem}
+.quadro h3{font-family:var(--sans);font-weight:800;font-size:.95rem;color:var(--azul-escuro);margin:0 0 .5rem;line-height:1.3}
+.quadro table{background:#fff}
+td.esq{text-align:left}
+td small{color:var(--cinza)}
+.anote dl+p,.anote p:last-child{margin-bottom:0}
+.anuncio h2.titulo{font-size:1.15rem}
+.datas .anote{margin-top:1rem;text-align:left}
+.anote.empilhado dl{display:block}
+.anote.empilhado dt{font-size:.8rem;padding-top:.7rem}
+.anote.empilhado dt:first-child{padding-top:0}
+.anote.empilhado dd{margin:.15rem 0 0}
+.mural{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:0 -1.1rem 1rem}
+.mural figure{margin:0}
+.mural img{width:100%;aspect-ratio:3/4;object-fit:cover}
+.mural .larga{grid-column:1 / -1}
+.mural .larga img{aspect-ratio:auto}
+.mural figcaption{padding:.3rem .5rem 0;font-size:.6rem}
+.fonte-nota{font-family:var(--sans);font-size:.7rem;color:var(--cinza)}
+@media (min-width:1000px){
+  .conteudo .mural{margin-left:0;margin-right:0;max-width:none!important;grid-template-columns:1fr 1fr 1fr}
+  .mural .larga{grid-column:1 / -1}
+  .mural .larga img{max-height:640px;object-fit:cover;object-position:center 40%;aspect-ratio:auto}
+  .conteudo>.anuncio h2.titulo{max-width:520px;margin-left:auto;margin-right:auto;text-align:left}
+  .datas .anote{max-width:520px;margin-left:auto;margin-right:auto}
+}
+@media print{
+  .mural{grid-template-columns:1fr 1fr}
+  .mural figure{break-inside:avoid}
+  .quadro{break-inside:avoid}
+}
+</style>
+</head>
+<body>
+<div class="jornal">
+<div class="barra">
+  <a href="#sumario">☰ Nesta edição</a>
+  <div class="fonte" aria-label="Tamanho da letra">
+    <button type="button" id="menor" aria-label="Diminuir letra">A−</button>
+    <button type="button" id="maior" aria-label="Aumentar letra">A+</button>
+  </div>
+</div>
+<header class="cabecalho" id="topo">
+  <img src="img/cabecalho.jpg" alt="Aposentado em Notícia, jornal da AAPIBR" width="1400" height="225">
+  <div class="edicao">Ano XXIX · Edição 215 · Dezembro de 2026</div>
+</header>
+<div class="conteudo">
+<!-- CAPA -->
+<article id="salao">
+  <span class="retranca">Reforma</span>
+  <h1>Salão da Associação ganha teto novo durante o recesso de fim de ano</h1>
+  <p class="linha-fina">Obra foi viabilizada com as mensalidades dos associados</p>
+  <figure>
+    <img src="img/salao.jpg" alt="Salão da AAPIBR com associados sentados às mesas, ventiladores e enfeites coloridos pendurados no teto" width="1400" height="784">
+    <figcaption>Foto: Thiago Brandão</figcaption>
+  </figure>
+  <div class="anote">
+    <h3>Anote</h3>
+    <dl>
+      <dt>Último dia</dt><dd>21 de dezembro (segunda-feira), último dia de atendimento antes do recesso</dd>
+      <dt>Recesso</dt><dd>22 de dezembro de 2026 a 3 de janeiro de 2027</dd>
+      <dt>Volta</dt><dd>4 de janeiro de 2027 (segunda-feira), com retorno escalonado das atividades</dd>
+    </dl>
+  </div>
+  <h2 class="titulo">Associação reforma o teto do salão e entra em recesso no fim do ano</h2>
+  <p class="capitular">O salão da Associação vai passar por uma reforma no teto durante o recesso de fim de ano. A obra foi viabilizada com os recursos das mensalidades pagas pelos associados e tem como objetivo oferecer um espaço melhor e mais seguro a todos que frequentam a sede.</p>
+  <p>O salão é um dos ambientes mais usados da Associação. É nele que acontecem os bailes de sexta-feira, parte das aulas e atividades da semana, as confraternizações das turmas e muitos dos encontros que fazem parte da rotina dos associados. Por isso, qualquer melhoria nesse espaço tem efeito direto no dia a dia de quem participa da programação.</p>
+  <p>Cuidar da estrutura de um prédio é uma tarefa que nem sempre aparece, mas que faz diferença no conforto e na segurança. Um teto em boas condições protege o ambiente, preserva o restante das instalações e permite que as atividades continuem acontecendo com tranquilidade ao longo do ano.</p>
+  <p>A reforma também mostra, de forma concreta, para onde vai a contribuição de cada associado. A mensalidade, paga mês a mês, se transforma em uma melhoria que todos poderão ver e aproveitar a partir de janeiro. É um retorno direto para quem mantém a Associação em funcionamento.</p>
+  <p>O momento coincide com um período de mais organização nas contas da entidade. Em setembro, a Associação concluiu o pagamento de um parcelamento de 60 meses junto à Receita Federal, encerrando um compromisso que acompanhava a gestão havia cinco anos. Com essa etapa encerrada, a Associação segue cuidando de suas obrigações e da manutenção do espaço que pertence aos associados.</p>
+  <h3 class="inter">O que muda durante o recesso</h3>
+  <p>Para que a obra possa ser feita, a Associação estará em recesso de 22 de dezembro de 2026 (terça-feira) a 3 de janeiro de 2027 (domingo). Nesse período, o atendimento na sede, os cursos, as atividades físicas, os atendimentos de saúde, o salão de beleza e os bailes ficam suspensos.</p>
+  <p>O atendimento volta em 4 de janeiro de 2027, segunda-feira. Algumas atividades, porém, retornam um pouco depois, de acordo com a agenda de cada professor e profissional. As datas estão no quadro desta página. A orientação é conferir o dia de retorno de cada atividade antes de se deslocar até a sede.</p>
+  <p>Quem precisar resolver pagamentos, agendamentos ou outras questões no atendimento deve procurar a Associação até 21 de dezembro, último dia antes do recesso.</p>
+  <h3 class="inter">Antes e depois nas redes</h3>
+  <p>A reforma também vai ganhar registros de antes e depois, que serão compartilhados nas redes sociais da Associação. Assim, mesmo durante o recesso, os associados poderão acompanhar a transformação do salão.</p>
+  <p>A Associação agradece a compreensão e a colaboração de cada associado durante o período e deseja boas festas a todos.</p>
+  <section class="quadro" id="retorno">
+    <h3>Confira quando cada atividade volta depois do recesso</h3>
+    <p>O atendimento da Associação retorna em 4 de janeiro, mas cada atividade tem sua própria data de volta. Confira abaixo e programe-se:</p>
+    <table>
+      <caption>Datas de retorno em janeiro</caption>
+      <thead><tr><th>Data</th><th>O que volta</th></tr></thead>
+      <tbody>
+        <tr><td><b>04/01</b><br><small>segunda</small></td><td class="esq">Atendimento da Associação, fisioterapia e drenagem</td></tr>
+        <tr><td><b>07/01</b><br><small>quinta</small></td><td class="esq">Clínico geral e cardiologia</td></tr>
+        <tr><td><b>08/01</b><br><small>sexta</small></td><td class="esq">Bailes</td></tr>
+        <tr><td><b>11/01</b><br><small>segunda</small></td><td class="esq">Professoras Marília, Daiane e Marglete; cabeleireira Eva</td></tr>
+        <tr><td><b>12/01</b><br><small>terça</small></td><td class="esq">Professores Marcelo e Evellyn; cabeleireira Maria; manicure Silvana; podóloga Valquíria</td></tr>
+      </tbody>
+    </table>
+    <p>Em caso de dúvida, procure o setor de atendimento ou ligue para (14) 3233-6437.</p>
+  </section>
+  <div class="botoes">
+    <a class="botao" href="https://wa.me/551432336437">WhatsApp</a>
+    <a class="botao tel" href="tel:+551432336437">Ligar (14) 3233-6437</a>
+  </div>
+</article>
+<nav class="sumario" id="sumario">
+  <h2>Nesta edição</h2>
+  <ol>
+    <li><a href="#retorno"><span>Recesso</span>Quando cada atividade volta em janeiro</a></li>
+    <li><a href="#presidente"><span>Palavra</span>Um ano construído com vocês</a></li>
+    <li><a href="#pagamento-balcao"><span>Atendimento</span>Novo sistema de pagamento no balcão</a></li>
+    <li><a href="#bailes"><span>Bailes</span>Último baile do ano e volta em 8 de janeiro</a></li>
+    <li><a href="#guaruja"><span>Viagens</span>Guarujá é o destino da próxima excursão</a></li>
+    <li><a href="#retrospectiva"><span>Retrospectiva</span>O que marcou 2026 na Associação</a></li>
+    <li><a href="#saude"><span>Saúde</span>Calor e festas pedem atenção</a></li>
+    <li><a href="#golpes"><span>Segurança</span>Como se proteger dos golpes de fim de ano</a></li>
+    <li><a href="#convivencia"><span>Convivência</span>Manter os laços também é cuidar da saúde</a></li>
+    <li><a href="#receita"><span>Receita</span>Salpicão de frango para a ceia</a></li>
+    <li><a href="#sorteio"><span>Sorteio</span>Ganhadoras da cesta básica</a></li>
+    <li><a href="#pagamentos"><span>Serviço</span>Datas de pagamento do INSS</a></li>
+    <li><a href="#galeria"><span>Fotos</span>Um dia de passeio no Termas Pacu</a></li>
+    <li><a href="#beneficios"><span>Benefícios</span>Convênios e telefones</a></li>
+  </ol>
+</nav>
+<!-- PALAVRA DA PRESIDENTE -->
+<article id="presidente" class="presidente">
+  <span class="retranca">Palavra da Presidente</span>
+  <div class="assinatura">
+    <img src="img/presidente.jpg" alt="Valquíria P. Valério" width="708" height="786">
+    <div><div class="nome">Valquíria P. Valério</div><div class="cargo">Presidente da AAPIBR</div></div>
+  </div>
+  <h2 class="titulo">Um ano construído com vocês</h2>
+  <p class="capitular">Chegamos ao fim de 2026, e este é um bom momento para olhar com calma para o caminho que percorremos juntos. Foi um ano de trabalho constante, de novidades na programação e de compromissos importantes cumpridos.</p>
+  <p>Ao longo dos últimos meses, a Associação manteve seus atendimentos, cursos, atividades físicas, bailes e excursões. Também ampliamos o que oferecemos aos associados. Começamos as aulas de Inglês, lançamos o curso Inclusão Digital 40+, abrimos espaço para o atendimento com cardiologista e firmamos parcerias que levam novas opções de cuidado a quem faz parte da nossa casa.</p>
+  <p>Foi também o ano em que concluímos o parcelamento de 60 meses junto à Receita Federal. Foram cinco anos honrando esse compromisso mês a mês, sem deixar de lado as atividades e os serviços. Encerrar essa etapa nos dá mais tranquilidade para planejar os próximos passos.</p>
+  <p>E fechamos dezembro com mais uma conquista. Durante o recesso, o teto do nosso salão será reformado, graças às mensalidades pagas pelos associados. É o espaço onde acontecem nossos bailes, aulas e encontros, e cuidar dele é cuidar de quem o frequenta. Cada contribuição se transforma em algo que todos poderão ver e aproveitar a partir de janeiro.</p>
+  <p>Quero agradecer aos associados que confiam no nosso trabalho e fazem da Associação um lugar de encontro. Agradeço aos colaboradores, professores, profissionais e parceiros que, no dia a dia, cuidam para que tudo funcione. E agradeço a quem participou de um baile, de uma aula, de uma viagem ou simplesmente passou pela secretaria para conversar. É essa presença que mantém a Associação viva.</p>
+  <p>Desejo a todos um Natal tranquilo, ao lado das pessoas queridas, e um 2027 com saúde, boas companhias e muitos encontros por aqui. Aproveitem o descanso. Nos vemos em janeiro, com o salão renovado.</p>
+  <p class="fecho">Valquíria P. Valério, Presidente da AAPIBR</p>
+</article>
+<!-- ATENDIMENTO -->
+<article id="pagamento-balcao">
+  <span class="retranca">Atendimento</span>
+  <h2 class="titulo">Novo sistema: pagamentos em atraso no balcão terão juros a partir de 4 de janeiro</h2>
+  <p class="capitular">A volta do recesso vai trazer uma mudança no atendimento da Associação. A partir de 4 de janeiro de 2027, segunda-feira, entra em funcionamento um novo sistema para o recebimento dos pagamentos feitos no balcão.</p>
+  <p>Com a mudança, os pagamentos feitos com atraso no balcão passarão a ter cobrança de juros. Quem paga em dia não terá nenhuma alteração no valor.</p>
+  <p>A adoção de um sistema próprio para os pagamentos segue uma prática comum em associações, clubes e entidades que reúnem muitos sócios. O registro organizado de cada mensalidade facilita o controle das contas, reduz erros, agiliza o atendimento e dá mais transparência à gestão dos recursos, que, como mostra a reforma do salão, voltam para os próprios associados.</p>
+  <p>A cobrança de juros sobre atrasos também ajuda a manter a regularidade das contribuições. É com as mensalidades em dia que a Associação consegue planejar despesas, manter os serviços funcionando e investir em melhorias no espaço.</p>
+  <div class="anote">
+    <h3>Como evitar a cobrança</h3>
+    <ul>
+      <li>Confira a data de vencimento da sua mensalidade e anote em um lugar fácil de consultar, como o calendário da cozinha ou a agenda do celular.</li>
+      <li>Se costuma pagar no balcão, organize-se para ir até a Associação antes do vencimento.</li>
+      <li>Guarde sempre o comprovante de pagamento.</li>
+      <li>Em caso de dúvida sobre valores, datas ou formas de pagamento, pergunte no atendimento antes do vencimento.</li>
+    </ul>
+  </div>
+  <p>Como a Associação estará em recesso de 22 de dezembro a 3 de janeiro, quem tiver algum pagamento pendente ou quiser tirar dúvidas sobre o novo sistema pode procurar o atendimento até 21 de dezembro. A partir de 4 de janeiro, a equipe também estará à disposição para explicar como funcionam os juros e esclarecer qualquer questão sobre a mudança.</p>
+  <a class="botao tel" href="tel:+551432336437">Informações (14) 3233-6437</a>
+</article>
+<aside class="anuncio">
+  <div class="selo">Recado da AAPIBR</div>
+  <a href="https://wa.me/551432336437"><img src="img/anuncio-whatsapp.jpg" alt="Precisa pedir 2ª via de boleto ou enviar comprovante de pagamento? WhatsApp (14) 3233-6437" loading="lazy"></a>
+</aside>
+<!-- BAILES -->
+<article id="bailes">
+  <span class="retranca">Convivência</span>
+  <h2 class="titulo">Último baile do ano é em 18 de dezembro; programação volta em 8 de janeiro</h2>
+  <div class="galeria">
+    <img src="img/baile-casal.jpg" alt="Casal dança no salão durante um baile da AAPIBR" loading="lazy">
+    <img src="img/baile-pista1.jpg" alt="Pista cheia em baile com bandeirinhas no teto" loading="lazy">
+    <img src="img/baile-pista3.jpg" alt="Casais dançam no salão iluminado por luzes coloridas" loading="lazy">
+    <img src="img/baile-banda2.jpg" alt="Músicos com sanfona tocam no palco do baile" loading="lazy">
+  </div>
+  <p class="so-tela credito">Fotos: Marcelo Ribamar</p>
+  <p class="capitular">As sextas-feiras de baile também entram em pausa no fim do ano. O último baile de 2026 acontece em 18 de dezembro, sexta-feira, e fecha uma temporada que reuniu associados, familiares e visitantes ao longo de todo o ano no salão da Associação.</p>
+  <p>Depois do recesso, a programação volta em 8 de janeiro de 2027, também uma sexta-feira. O retorno acontece já com o salão de teto reformado.</p>
+  <p>Os bailes estão entre as tradições mais conhecidas da Associação. Semana após semana, a pista recebe quem gosta de dançar, rever amigos e passar algumas horas em boa companhia. Para muitos frequentadores, a sexta-feira de baile é um compromisso fixo na agenda.</p>
+  <p>Em 2026, a programação apostou em edições temáticas, que deram uma cara diferente a cada noite. Passaram pelo salão o Baile dos Solteiros e o Bailão do Brega &amp; Chique, em julho; o Baile Outubro Rosa e o Baile de Halloween, em outubro; e o Baile Novembro Azul e o Bailão Par ou Ímpar, em novembro. Algumas dessas edições também ajudaram a lembrar campanhas de saúde, como as de prevenção ao câncer de mama e de próstata.</p>
+  <p>Além da diversão, a dança movimenta o corpo, trabalha a coordenação e o equilíbrio e cria oportunidades de convivência. Em uma fase da vida em que a rotina pode ficar mais restrita, ter um lugar certo para encontrar pessoas faz diferença.</p>
+  <p>A atração, os horários e os valores do baile de encerramento, assim como da primeira noite de 2027, são divulgados nos comunicados e nas redes sociais da Associação. Também é possível obter as informações diretamente com a equipe.</p>
+  <div class="anote">
+    <h3>Anote</h3>
+    <dl>
+      <dt>Último baile</dt><dd>18 de dezembro (sexta-feira)</dd>
+      <dt>Volta</dt><dd>8 de janeiro de 2027 (sexta-feira)</dd>
+    </dl>
+  </div>
+  <p>Aproveite a última sexta-feira de baile do ano e anote na agenda: a pista reabre em 8 de janeiro.</p>
+  <a class="botao" href="https://wa.me/551432336437">Informações pelo WhatsApp (14) 3233-6437</a>
+</article>
+<!-- VIAGENS -->
+<article id="guaruja">
+  <span class="retranca">Viagens</span>
+  <h2 class="titulo">Guarujá é o destino da próxima excursão da Associação</h2>
+  <p class="capitular">A próxima excursão da Associação já tem destino: o Guarujá, no litoral paulista. A viagem está prevista para abril de 2027.</p>
+  <p>O Guarujá fica na Ilha de Santo Amaro, na Baixada Santista, e é um dos destinos de praia mais conhecidos do estado de São Paulo. O município reúne praias de perfis diferentes, como a das Pitangueiras, com orla urbana e calçadão, e a da Enseada, uma das mais extensas da cidade. Abril costuma ser um mês mais tranquilo no litoral, depois da alta temporada de verão, o que favorece passeios com menos movimento.</p>
+  <p>A escolha mantém o litoral na programação de viagens da Associação, que em 2026 levou associados a destinos variados. Em maio, o grupo fez uma excursão à praia. Em agosto, entre os dias 7 e 9, a viagem passou por Águas de Lindóia, Monte Sião e Serra Negra, com hospedagem no Hotel Mantovani. Em novembro, no dia 6, foi a vez do bate-volta ao Termas Pacu, que aparece nas Fotos do Mês desta edição.</p>
+  <p>Viajar em grupo tem vantagens que vão além do destino. A organização fica a cargo da Associação, o trajeto é feito em companhia de pessoas conhecidas e o passeio ganha momentos de conversa e convivência. Para quem prefere não viajar sozinho, a excursão é uma forma segura e confortável de conhecer novos lugares.</p>
+  <p>As datas exatas, os valores, as condições de pagamento, a hospedagem e os horários de saída e retorno serão divulgados pela Associação assim que a programação estiver fechada. Como as vagas das excursões costumam ser limitadas, quem já tem interesse pode procurar o atendimento e deixar o nome registrado para receber as informações em primeira mão.</p>
+  <a class="botao" href="https://wa.me/551432336437">Deixar o nome pelo WhatsApp (14) 3233-6437</a>
+</article>
+<aside class="anuncio">
+  <div class="selo">Excursão AAPIBR</div>
+  <a href="https://wa.me/551432336437"><img src="img/anuncio-guaruja.jpg" alt="Excursão para o Guarujá, para sócios e não sócios. Saída segunda, 26/04, na Associação dos Aposentados, chegar até as 5h15. Retorno sexta, 30/04, após o almoço. Hospedagem na Sociedade Recreativa dos Bandeirantes, com café da manhã, almoço e jantar inclusos. Valor adulto à vista R$ 2.200; crianças até 10 anos à vista R$ 1.400. Informações e reservas (14) 3233-6437" loading="lazy"></a>
+</aside>
+<!-- RETROSPECTIVA -->
+<article id="retrospectiva">
+  <span class="retranca">Retrospectiva</span>
+  <h2 class="titulo">Cursos, viagens e novos atendimentos marcaram 2026 na Associação</h2>
+  <div class="galeria">
+    <img class="larga" src="img/retro-julina.jpg" alt="Alunas e alunos reunidos em volta da mesa de doces na Festa Julina, no salão decorado com bandeirinhas" loading="lazy">
+    <img src="img/retro-ingles.jpg" alt="Professora escreve no quadro durante aula de Inglês" loading="lazy">
+    <img src="img/retro-digital.jpg" alt="Professora sorri ao lado de alunos nos computadores da aula de Inclusão Digital" loading="lazy">
+    <img src="img/retro-pilates.jpg" alt="Turma de pilates comemora com os braços para cima, sentada em bolas de exercício" loading="lazy">
+    <img src="img/retro-dengue.jpg" alt="Associados assistem a palestra de prevenção à dengue no salão" loading="lazy">
+  </div>
+  <p class="so-tela credito">Fotos: Osvane Ferreira e Divulgação AAPIBR</p>
+  <p class="capitular">O calendário de 2026 está perto do fim, e o balanço do ano mostra uma Associação com mais opções para os associados. Ao lado das atividades que já faziam parte da rotina, a programação ganhou cursos, atendimentos e parcerias, além de viagens e encontros que movimentaram a agenda de janeiro a dezembro.</p>
+  <p>Na área de aprendizado, o ano trouxe duas novidades. Em julho, começaram as aulas de Inglês, com a professora Evellyn, abrindo espaço para quem sempre quis estudar um novo idioma ou retomar o que aprendeu há muito tempo. Em agosto, foi a vez do Inclusão Digital 40+, curso que reúne informática, smartphone e inteligência artificial e ajuda os participantes a usar o celular e o computador com mais segurança e autonomia.</p>
+  <p>A saúde também ganhou reforço. O atendimento com cardiologista passou a integrar os serviços oferecidos na sede, ao lado do clínico geral, da fisioterapia e de outros atendimentos. Fora da sede, a parceria com a Lumina Fisioterapia e Bem-Estar garantiu condições especiais aos associados em atendimentos de fisioterapia. A programação também incluiu uma palestra de prevenção à dengue, com orientações sobre cuidados com recipientes e locais que acumulam água.</p>
+  <p>As turmas de atividade física seguiram ativas durante todo o ano, com Pilates Solo, Pilates Dance, Pilates Fitness Dance e Treinamento Funcional. Além das aulas, houve espaço para confraternização, como a Festa Julina das turmas da professora Daiane, que reuniu as alunas em uma manhã de roupas típicas, decoração e conversa.</p>
+  <p>As viagens levaram o grupo à praia em maio, a Águas de Lindóia, Monte Sião e Serra Negra em agosto e ao Termas Pacu em novembro. Nas sextas-feiras, os bailes mantiveram a tradição, com edições temáticas ao longo do segundo semestre.</p>
+  <p>Nos bastidores, 2026 também foi o ano em que a Associação concluiu o parcelamento de 60 meses junto à Receita Federal, encerrando um compromisso de cinco anos. E o ano termina com a reforma do teto do salão, feita com os recursos das mensalidades.</p>
+  <p>Cada uma dessas ações dependeu de quem participou: alunos, frequentadores dos bailes, viajantes, professores, profissionais e colaboradores. Em 2027, a expectativa é seguir com a programação e trazer novas oportunidades, que serão divulgadas nas próximas edições e nas redes sociais.</p>
+</article>
+<!-- SAÚDE -->
+<article id="saude">
+  <span class="retranca">Saúde</span>
+  <h2 class="titulo">Calor e festas de fim de ano pedem atenção redobrada com a saúde</h2>
+  <p class="capitular">Dezembro reúne duas situações que merecem cuidado: os dias mais quentes do verão e a mudança de rotina causada pelas festas, viagens e visitas. Algumas atitudes simples ajudam a atravessar esse período com mais conforto e segurança.</p>
+  <h3 class="inter">Hidratação em primeiro lugar</h3>
+  <p>Com a idade, a sensação de sede tende a diminuir. Por isso, muitas pessoas idosas bebem menos água do que o corpo precisa, mesmo em dias de calor intenso. A orientação é não esperar a sede aparecer: manter uma garrafa de água por perto e beber pequenas quantidades ao longo do dia. Frutas ricas em água, como melancia, melão e laranja, também ajudam. Quem tem restrição de líquidos por orientação médica deve seguir a recomendação do seu médico.</p>
+  <h3 class="inter">Cuidado com o sol</h3>
+  <p>Nos horários de sol mais forte, entre o fim da manhã e o meio da tarde, o ideal é evitar a exposição direta. Roupas leves e claras, chapéu e protetor solar são aliados, principalmente em passeios e viagens. Ambientes ventilados e pausas na sombra ajudam a evitar o mal-estar causado pelo calor.</p>
+  <h3 class="inter">Mesa farta, com moderação</h3>
+  <p>As ceias de Natal e Ano-Novo costumam reunir pratos mais pesados, doces e bebidas. Comer em porções menores, variar com saladas e frutas e não ficar longos períodos sem se alimentar ajudam a evitar desconfortos. Alimentos preparados com antecedência devem ser guardados na geladeira, já que o calor favorece a contaminação. Quem segue dieta orientada por médico ou nutricionista deve manter os cuidados também nas festas.</p>
+  <h3 class="inter">Remédios na hora certa</h3>
+  <p>Viagens, visitas e noites de festa podem bagunçar os horários. Vale levar os medicamentos de uso contínuo na bagagem de mão, em quantidade suficiente, e usar o despertador do celular como lembrete.</p>
+  <div class="anote">
+    <h3>Sinais de alerta</h3>
+    <p>Tontura, confusão, fraqueza intensa, boca muito seca, pouca urina, dor de cabeça forte ou mal-estar persistente podem indicar desidratação ou outros problemas. Nesses casos, a orientação é procurar atendimento médico, sem esperar a situação melhorar sozinha.</p>
+  </div>
+  <p>Durante o recesso, os atendimentos de saúde da Associação ficam suspensos. O clínico geral e a cardiologia retornam em 7 de janeiro de 2027, quinta-feira, e a fisioterapia volta em 4 de janeiro. Em situações de urgência, procure o serviço de saúde mais próximo.</p>
+</article>
+<!-- GOLPES -->
+<article id="golpes">
+  <span class="retranca">Inclusão Digital</span>
+  <h2 class="titulo">Golpes se multiplicam no fim de ano; saiba como se proteger</h2>
+  <figure>
+    <img src="img/golpes.jpg" alt="Aluno usa o computador e o celular durante aula de Inclusão Digital" loading="lazy" width="720" height="1280" style="max-height:70vh;width:auto;margin:0 auto">
+    <figcaption>Foto: Divulgação AAPIBR</figcaption>
+  </figure>
+  <p class="capitular">O fim de ano movimenta as compras, as mensagens de felicitações e as transferências de dinheiro. É justamente nesse período que os golpes digitais costumam aumentar. Os criminosos aproveitam a pressa, a distração e a boa vontade das pessoas para pedir dinheiro, dados pessoais ou senhas.</p>
+  <p>Conhecer os golpes mais comuns é a melhor forma de não cair neles.</p>
+  <div class="anote empilhado">
+    <h3>Os golpes mais frequentes</h3>
+    <dl>
+      <dt>Falso parente</dt><dd>Alguém envia mensagem dizendo que é filho, neto ou outro familiar, informa que trocou de número e pede um Pix com urgência para pagar uma conta.</dd>
+      <dt>Falsa promoção</dt><dd>Anúncios e links com preços muito abaixo do normal levam a sites falsos, que recebem o pagamento e nunca entregam o produto.</dd>
+      <dt>Falsa entrega</dt><dd>Mensagens por SMS ou WhatsApp avisam que uma encomenda está parada e pedem o pagamento de uma taxa por meio de um link.</dd>
+      <dt>Falsa central do banco</dt><dd>Uma ligação ou mensagem informa sobre uma compra suspeita e pede senha, código recebido por SMS ou a instalação de um aplicativo.</dd>
+      <dt>Falso servidor do INSS</dt><dd>Alguém oferece revisão de aposentadoria, liberação de valores ou atualização de cadastro em troca de dados ou de um pagamento antecipado.</dd>
+    </dl>
+  </div>
+  <h3 class="inter">Como se proteger</h3>
+  <p>Desconfie de qualquer pedido de dinheiro feito com pressa. Se um familiar pedir ajuda por mensagem, ligue para o número antigo dele ou confirme com outra pessoa da família antes de transferir qualquer valor.</p>
+  <p>Não clique em links recebidos por mensagem. Para conferir uma compra, uma entrega ou um benefício, acesse diretamente o aplicativo oficial ou procure a empresa pelos canais que você já conhece.</p>
+  <p>Nunca informe senhas nem códigos recebidos por SMS. Bancos e o INSS não pedem esses dados por telefone ou mensagem. Diante de uma ligação suspeita, desligue e procure a agência ou o canal oficial.</p>
+  <p>Em caso de golpe, avise o banco imediatamente e registre um boletim de ocorrência. Quanto mais rápido o aviso, maiores as chances de bloquear a transação.</p>
+  <h3 class="inter">Aprender também protege</h3>
+  <p>Saber usar o celular com segurança é um dos temas trabalhados no curso Inclusão Digital 40+, oferecido pela Associação desde agosto. Nas aulas, os participantes aprendem a usar aplicativos, configurar o aparelho e reconhecer situações de risco, sempre no próprio ritmo e com orientação. Quem tiver interesse em participar em 2027 pode procurar o atendimento a partir de 4 de janeiro.</p>
+  <a class="botao tel" href="tel:+551432336437">Informações (14) 3233-6437</a>
+</article>
+<!-- CONVIVÊNCIA -->
+<article id="convivencia">
+  <span class="retranca">Convivência</span>
+  <h2 class="titulo">No fim de ano, manter os laços também é cuidar da saúde</h2>
+  <figure>
+    <img src="img/convivencia.jpg" alt="Alunas sorridentes posam abraçadas, com espaguetes de piscina coloridos, na sala de atividades" loading="lazy" width="1200" height="900">
+    <figcaption>Foto: Divulgação AAPIBR</figcaption>
+  </figure>
+  <p class="capitular">Dezembro é tradicionalmente o mês dos encontros. As famílias se reúnem, os amigos trocam mensagens e a agenda se enche de confraternizações. Para muitas pessoas, porém, o período também pode trazer o sentimento de solidão, seja pela distância dos parentes, pela ausência de quem já partiu ou por uma rotina que fica mais vazia.</p>
+  <p>Entre as pessoas idosas, esse sentimento merece atenção. Estudos na área do envelhecimento associam o isolamento social a impactos na saúde física e emocional. Manter contato com outras pessoas, ter com quem conversar e participar de atividades em grupo estão entre os fatores que contribuem para a qualidade de vida.</p>
+  <p>Na Associação, esses laços são construídos no dia a dia. Uma aula de Pilates, uma tarde no salão de beleza, um baile de sexta-feira ou uma viagem em grupo se tornam também oportunidades de fazer amigos. Muitas das amizades que começam ali seguem fora da sede.</p>
+  <p>O recesso de fim de ano interrompe a programação por alguns dias, mas não precisa interromper o contato. Uma ligação para um colega de turma, uma mensagem desejando boas festas, um café combinado com quem se conheceu no baile: pequenos gestos ajudam a manter a convivência viva até a volta das atividades.</p>
+  <p>Vale também olhar ao redor. Um vizinho, um parente ou um amigo que vai passar as festas sozinho pode receber uma visita ou um convite para a ceia. Para quem está do outro lado, esse cuidado faz diferença.</p>
+  <p>E, para quem sente falta de companhia e de uma rotina mais movimentada, a Associação está de portas abertas. A partir de 4 de janeiro, o atendimento pode apresentar as atividades, os cursos e os encontros disponíveis. Familiares e amigos também podem procurar a Associação para conhecer a programação.</p>
+  <a class="botao" href="https://wa.me/551432336437">Informações pelo WhatsApp (14) 3233-6437</a>
+</article>
+<!-- DATAS -->
+<aside class="anuncio datas">
+  <div class="selo">Datas de dezembro e janeiro</div>
+  <img src="img/anuncio-natal.jpg" alt="Feliz Natal. Que o Natal seja de encontro, respeito e boas lembranças. Feliz Natal aos associados e às suas famílias. AAPIBR" loading="lazy">
+  <div class="anote empilhado">
+    <dl>
+      <dt>25/12, Natal</dt><dd>Uma data para estar perto de quem faz parte da nossa história. A Associação deseja a todos os associados, familiares, colaboradores e parceiros um Natal tranquilo, com saúde e boas companhias.</dd>
+      <dt>01/01, Confraternização Universal</dt><dd>O primeiro dia do ano convida a recomeços e a novos planos. Que 2027 traga saúde, encontros e muitos momentos compartilhados. Nos vemos na volta das atividades, a partir de 4 de janeiro.</dd>
+    </dl>
+  </div>
+</aside>
+<!-- RECEITA -->
+<article id="receita" class="receita">
+  <span class="retranca">Receitas da AAPIBR</span>
+  <h2 class="titulo">Salpicão de frango para a ceia</h2>
+  <p class="linha-fina">Presença frequente nas mesas de Natal e Ano-Novo, o salpicão combina bem com os dias quentes de dezembro. É um prato frio, que pode ser preparado com antecedência e libera tempo para outros preparativos da ceia.</p>
+  <p>Outra vantagem é a flexibilidade: a receita aceita trocas e acréscimos de acordo com o gosto da família e com o que já existe na despensa. Esta versão rende cerca de 4 porções.</p>
+  <h3>Ingredientes</h3>
+  <ul>
+    <li>2 xícaras de peito de frango cozido e desfiado</li>
+    <li>1 cenoura ralada</li>
+    <li>1 maçã picada em cubos pequenos</li>
+    <li>½ xícara de milho verde</li>
+    <li>2 colheres de sopa de uva-passa (opcional)</li>
+    <li>3 colheres de sopa de maionese ou iogurte natural</li>
+    <li>Cheiro-verde picado e sal a gosto</li>
+    <li>Batata palha para finalizar</li>
+  </ul>
+  <h3>Modo de preparo</h3>
+  <p>Em uma tigela, misture o frango, a cenoura, a maçã, o milho e a uva-passa. Acrescente a maionese ou o iogurte, tempere com sal e cheiro-verde e misture bem.</p>
+  <p>Leve à geladeira até a hora de servir. Coloque a batata palha só no momento de servir, para que ela continue crocante.</p>
+  <h3>Dicas</h3>
+  <p>Por levar maionese ou iogurte, o salpicão deve ficar na geladeira até o momento de ir à mesa e não deve permanecer muito tempo fora dela, principalmente nos dias de calor. As sobras devem voltar logo para a geladeira, em pote bem fechado.</p>
+  <p>Para variar, a uva-passa pode ser trocada por abacaxi picado, e o salsão picado dá mais crocância. Quem prefere uma versão mais leve pode usar só o iogurte natural no lugar da maionese.</p>
+</article>
+<!-- SORTEIO -->
+<article id="sorteio" class="sorteio">
+  <span class="retranca">Sorteio da cesta básica</span>
+  <h2 class="titulo">Conheça as ganhadoras desta edição</h2>
+  <div class="fotos">
+    <figure><img src="img/sorteio1.jpg" alt="Maria Antonia Ferraz Magalhães sentada ao lado da cesta básica" loading="lazy"><figcaption>Maria Antonia Ferraz Magalhães</figcaption></figure>
+    <figure><img src="img/sorteio2.jpg" alt="Maria Aparecida Guntendorfer em pé ao lado da cesta básica" loading="lazy"><figcaption>Maria Aparecida Guntendorfer</figcaption></figure>
+  </div>
+  <p>As associadas Maria Antonia Ferraz Magalhães e Maria Aparecida Guntendorfer foram as ganhadoras do sorteio de cesta básica desta edição. Parabéns às duas!</p>
+  <p class="ganhadores">Maria Antonia Ferraz Magalhães<br>Maria Aparecida Guntendorfer</p>
+  <p>O sorteio de cesta básica é uma das ações da Associação, e os nomes das ganhadoras e dos ganhadores são divulgados a cada edição do jornal.</p>
+  <p>Para participar do sorteio é fácil: a cada mensalidade paga na sede da Associação ou, na apresentação do recibo do banco na secretaria, o associado recebe um cupom que deve ser preenchido e depositado na urna azul, que fica à disposição na entrada da Associação dos Aposentados de Bauru. Para saber mais sobre os próximos sorteios, procure o atendimento a partir de 4 de janeiro.</p>
+</article>
+<!-- PAGAMENTOS -->
+<article id="pagamentos">
+  <span class="retranca">Serviço</span>
+  <h2 class="titulo">Calendário do INSS: benefícios de dezembro e janeiro</h2>
+  <p>Os pagamentos referentes a dezembro de 2026 começam em 22 de dezembro e seguem até 8 de janeiro. Já os benefícios de janeiro de 2027 são pagos entre 25 de janeiro e 5 de fevereiro. A data de cada pessoa depende do valor do benefício e do último número do cartão, sem considerar o dígito que vem depois do traço.</p>
+  <p class="so-tela">Toque no último número do seu cartão de benefício (sem contar o dígito depois do traço) para ver suas datas.</p>
+  <div class="consulta so-tela" role="group" aria-label="Final do benefício">
+    <button type="button">1</button><button type="button">2</button><button type="button">3</button><button type="button">4</button><button type="button">5</button>
+    <button type="button">6</button><button type="button">7</button><button type="button">8</button><button type="button">9</button><button type="button">0</button>
+  </div>
+  <div class="resultado so-tela" id="resultado" aria-live="polite">Escolha um número acima.</div>
+  <table id="t-ate">
+    <caption>Quem recebe até um salário mínimo</caption>
+    <thead><tr><th>Final</th><th>Dez/2026</th><th>Jan/2027</th></tr></thead>
+    <tbody>
+      <tr><td>1</td><td>22/12</td><td>25/01</td></tr>
+      <tr><td>2</td><td>23/12</td><td>26/01</td></tr>
+      <tr><td>3</td><td>28/12</td><td>27/01</td></tr>
+      <tr><td>4</td><td>29/12</td><td>28/01</td></tr>
+      <tr><td>5</td><td>30/12</td><td>29/01</td></tr>
+      <tr><td>6</td><td>04/01</td><td>01/02</td></tr>
+      <tr><td>7</td><td>05/01</td><td>02/02</td></tr>
+      <tr><td>8</td><td>06/01</td><td>03/02</td></tr>
+      <tr><td>9</td><td>07/01</td><td>04/02</td></tr>
+      <tr><td>0</td><td>08/01</td><td>05/02</td></tr>
+    </tbody>
+  </table>
+  <table id="t-acima">
+    <caption>Quem recebe acima de um salário mínimo</caption>
+    <thead><tr><th>Final</th><th>Dez/2026</th><th>Jan/2027</th></tr></thead>
+    <tbody>
+      <tr><td>1 e 6</td><td>04/01</td><td>01/02</td></tr>
+      <tr><td>2 e 7</td><td>05/01</td><td>02/02</td></tr>
+      <tr><td>3 e 8</td><td>06/01</td><td>03/02</td></tr>
+      <tr><td>4 e 9</td><td>07/01</td><td>04/02</td></tr>
+      <tr><td>5 e 0</td><td>08/01</td><td>05/02</td></tr>
+    </tbody>
+  </table>
+  <p class="fonte-nota">Fonte: calendário divulgado pelo INSS em dezembro de 2026. A data exata do seu benefício também pode ser consultada no aplicativo ou no site Meu INSS e pela central 135.</p>
+</article>
+<!-- GALERIA -->
+<article id="galeria">
+  <span class="retranca">Fotos do mês</span>
+  <h2 class="titulo">Um dia de passeio no Termas Pacu</h2>
+  <p class="capitular">No dia 6 de novembro, a turma da Associação deixou a rotina de lado e seguiu para o Termas Pacu, em uma excursão de bate-volta. O grupo saiu de Bauru pela manhã, aproveitou o dia entre piscinas, descanso e conversa e voltou no fim da tarde, com muitas histórias para contar.</p>
+  <p>Confira alguns registros do passeio. A Associação agradece a todos que participaram e fizeram desse dia um encontro especial.</p>
+  <div class="mural">
+    <figure class="larga"><img src="img/termas11.jpg" alt="Cinco associadas posam abraçadas dentro da piscina de areia branca do Termas Pacu" loading="lazy"><figcaption>Amigos da Associação reunidos para a foto do passeio.</figcaption></figure>
+    <figure><img src="img/termas9.jpg" alt="Grupo de associadas de maiô na água rasa da piscina" loading="lazy"><figcaption>Hora de aproveitar as piscinas do Termas Pacu.</figcaption></figure>
+    <figure><img src="img/termas1.jpg" alt="Associada sentada em um barco decorativo entre palmeiras" loading="lazy"><figcaption>Um dia de sol, água e boa companhia.</figcaption></figure>
+    <figure><img src="img/termas8.jpg" alt="Associados sorriem à mesa durante o café da manhã" loading="lazy"><figcaption>Pausa para descansar e colocar a conversa em dia.</figcaption></figure>
+    <figure><img src="img/termas3.jpg" alt="Associados se servem no café da manhã do passeio" loading="lazy"></figure>
+    <figure><img src="img/termas7.jpg" alt="Casal de associados sorri à mesa do café" loading="lazy"></figure>
+    <figure><img src="img/termas6.jpg" alt="Duas associadas tomam café em mesa com vista para o parque" loading="lazy"></figure>
+    <figure><img src="img/termas2.jpg" alt="Três pessoas à mesa durante o café da manhã" loading="lazy"></figure>
+    <figure><img src="img/termas15.jpg" alt="Casal escolhe pães e pão de queijo no bufê" loading="lazy"></figure>
+  </div>
+  <p class="credito">Fotos: Marília Romão</p>
+</article>
+<!-- BENEFÍCIOS -->
+<section class="bloco" id="beneficios">
+  <span class="retranca">Benefícios da AAPIBR</span>
+  <h2 class="titulo">Em 2027, a programação volta completa e com o salão renovado</h2>
+  <p class="capitular">Ser associado significa ter acesso, em um mesmo endereço, a uma programação que reúne saúde, aprendizado, movimento, cuidado pessoal e convivência. E a contribuição de cada associado também se reverte em melhorias para o próprio espaço, como a reforma do teto do salão feita neste recesso.</p>
+  <p>Na área da saúde, a Associação oferece atendimento com clínico geral e cardiologista, fisioterapia e drenagem, além de podologia. Fora da sede, a parceria com a Lumina Fisioterapia e Bem-Estar garante condições especiais aos associados.</p>
+  <p>Para quem quer aprender, há os cursos de Inglês e Inclusão Digital 40+. Para manter o corpo ativo, as opções incluem Pilates Solo, Pilates Dance, Pilates Fitness Dance e Treinamento Funcional. O salão de beleza conta com cabeleireiras e manicure, e a agenda de convivência inclui os bailes de sexta-feira e as excursões, com o Guarujá já definido como próximo destino.</p>
+  <p>Toda essa programação retorna em janeiro, de forma escalonada, conforme o quadro publicado nesta edição. Para conhecer as atividades, conferir valores, horários e vagas ou se associar, procure o atendimento a partir de 4 de janeiro.</p>
+<details open>
+    <summary>Atendimento médico na sede</summary>
+    <div class="det"><p>Clínica Geral e Cardiologista: Dr. Marcelo Bressan, às quintas-feiras, a cada 15 dias, a partir das 8h.</p>
+    <a class="botao tel" href="tel:+551432336437">Agendar (14) 3233-6437</a></div>
+  </details>
+
+  <details>
+    <summary>Atendimento especializado na sede</summary>
+    <div class="det"><ul class="convenios">
+      <li><b>Acupuntura</b><a href="tel:+5514996021501">99602-1501</a></li>
+      <li><b>Drenagem Linfática</b><a href="tel:+5514997150668">99715-0668</a></li>
+      <li><b>Fisioterapia</b><a href="tel:+5514997415958">99741-5958</a><a href="tel:+5514997595309">99759-5309</a></li>
+      <li><b>Limpeza de pele</b><a href="tel:+5514997150668">99715-0668</a></li>
+      <li><b>Massagem relaxante</b><a href="tel:+5514997150668">99715-0668</a></li>
+      <li><b>Nutricionistas</b><a href="tel:+5514996021501">99602-1501</a></li>
+      <li><b>Podologia</b><a href="tel:+551432336437">3233-6437</a></li>
+    </ul></div>
+  </details>
+
+  <details>
+    <summary>Cursos e salão de beleza</summary>
+    <div class="det">
+      <p><strong>Cursos:</strong> aulas de pilates, treinamento funcional, inglês, inclusão digital 40+, pilates dance e zumba. Inscrições: (14) 3233-6437.</p>
+      <p><strong>Salão de beleza:</strong> cabeleireira unissex, manicure e pedicure. Horário: das 8h às 17h (segunda a sexta-feira). Agendamento pelo fone (14) 3233-6437.</p>
+    </div>
+  </details>
+
+  <details>
+    <summary>Convênios com preços reduzidos (50)</summary>
+    <div class="det">
+      <input class="busca so-tela" id="busca" type="search" placeholder="Procurar: dentista, ótica, psicóloga..." aria-label="Procurar convênio">
+      <ul class="convenios" id="lista-convenios">
+        <li><b>A Medicinal</b><a href="tel:+551431041321">3104-1321</a><a href="tel:+551432264757">3226-4757</a></li>
+        <li><b>Academia Guaraná - Bela Vista</b><a href="tel:+5514999022448">99902-2448</a></li>
+        <li><b>Academia Guaraná - Santa Luzia</b><a href="tel:+551432391012">3239-1012</a><a href="tel:+5514999026281">99902-6281</a></li>
+        <li><b>Acesso Saúde</b><a href="tel:+551432085559">3208-5559</a><a href="tel:+5514991565252">99156-5252</a></li>
+        <li><b>Avenida Foto e Vídeo</b><a href="tel:+551438799798">3879-9798</a></li>
+        <li><b>Cassio Andrade Massagem Terapêutica</b><a href="tel:+5514988262223">98826-2223</a><a href="tel:+5514997912223">99791-2223</a></li>
+        <li><b>CDA Medicinal</b><a href="tel:+551431021300">3102-1300</a></li>
+        <li><b>Centro Médico Azarias</b><a href="tel:+551432242323">3224-2323</a></li>
+        <li><b>Cirurgiã dentista Marta Liporacci</b><a href="tel:+551430164762">3016-4762</a><a href="tel:+5514996044654">99604-4654</a></li>
+        <li><b>Clínica Cidade</b><a href="tel:+551421093970">2109-3970</a><a href="tel:+5514991783191">99178-3191</a></li>
+        <li><b>Clínica Dermatológica</b><a href="tel:+551432231144">3223-1144</a></li>
+        <li><b>Clínica do Pet</b><a href="tel:+5514996463315">99646-3315</a></li>
+        <li><b>Clínica Med Nuclear de Bauru Cintilograf</b><a href="tel:+551433665500">3366-5500</a></li>
+        <li><b>Clínica Salute Dr Mirian Tobias</b><a href="tel:+551432066330">3206-6330</a></li>
+        <li><b>Clínica Terra</b><a href="tel:+551438799005">3879-9005</a><a href="tel:+551438799006">3879-9006</a></li>
+        <li><b>Clisound Fonoaudiologia</b><a href="tel:+551432344142">3234-4142</a></li>
+        <li><b>Denteliê Odontologia</b><a href="tel:+551440097777">4009-7777</a><a href="tel:+5514981205859">98120-5859</a></li>
+        <li><b>Dentista Luiz Tagliani</b><a href="tel:+551430168285">3016-8285</a><a href="tel:+5514988245970">98824-5970</a></li>
+        <li><b>Dra Maria Moura Fitoterapeuta</b><a href="tel:+551432327090">3232-7090</a><a href="tel:+5514997547090">99754-7090</a></li>
+        <li><b>Duke Centro Médico Dr Agnaldo Miranda</b><a href="tel:+551432437609">3243-7609</a></li>
+        <li><b>Escola de Inglês Wizard</b><a href="tel:+551432341005">3234-1005</a><a href="tel:+551432341682">3234-1682</a></li>
+        <li><b>Espaço Atividade Fisio Aquática</b><a href="tel:+551430104398">3010-4398</a><a href="tel:+5514998114469">99811-4469</a></li>
+        <li><b>Essencial Aparelhos Auditivos</b><a href="tel:+5514998931825">99893-1825</a><a href="tel:+5514991093988">99109-3988</a></li>
+        <li><b>Fisioterapeuta Domiciliar Fatima Arruda</b><a href="tel:+5514991376562">99137-6562</a></li>
+        <li><b>Ginecologista Dr Adriana Maia</b><a href="tel:+551432277103">3227-7103</a></li>
+        <li><b>Grupo Binaural Aparelhos Auditivos</b><a href="tel:+551432232621">3223-2621</a></li>
+        <li><b>Instituto de Olhos</b><a href="tel:+551432345237">3234-5237</a></li>
+        <li><b>Magistral Pharma</b><a href="tel:+551432125051">3212-5051</a><a href="tel:+5514998179346">99817-9346</a></li>
+        <li><b>Mirian Belancieri Aula de Teclado</b><a href="tel:+5514981302271">98130-2271</a></li>
+        <li><b>Nucleon Medicina Nuclear</b><a href="tel:+551432450373">3245-0373</a><a href="tel:+5514998703003">99870-3003</a></li>
+        <li><b>Odontoclinic</b><a href="tel:+551432457624">3245-7624</a><a href="tel:+5514981223097">98122-3097</a></li>
+        <li><b>Oftalmologista Renato Silva</b><a href="tel:+551432237730">3223-7730</a></li>
+        <li><b>Optica Vitoria</b><a href="tel:+5514998395352">99839-5352</a></li>
+        <li><b>Ótica Diniz</b><a href="tel:+551432080817">3208-0817</a></li>
+        <li><b>Ótica Life</b><a href="tel:+5514988327621">98832-7621</a></li>
+        <li><b>Pharmacia Specífica</b><a href="tel:+551431043355">3104-3355</a></li>
+        <li><b>Psicóloga Deiza Franco</b><a href="tel:+5514998344292">99834-4292</a></li>
+        <li><b>Psicóloga Elizabete Kuruzawa</b><a href="tel:+5514997121866">99712-1866</a></li>
+        <li><b>Psicóloga Nancy Irie</b><a href="tel:+5514998345027">99834-5027</a></li>
+        <li><b>Psicóloga Rita de Cassia</b><a href="tel:+5514991261553">99126-1553</a></li>
+        <li><b>Radiologia 3D</b><a href="tel:+551432231243">3223-1243</a><a href="tel:+551432451245">3245-1245</a></li>
+        <li><b>Sabor de Família Congelados</b><a href="tel:+5514998080019">99808-0019</a></li>
+        <li><b>Salutar Laboratório</b><a href="tel:+551432431999">3243-1999</a><a href="tel:+5514981108846">98110-8846</a></li>
+        <li><b>Santiago Laboratório</b><a href="tel:+551432270353">3227-0353</a></li>
+        <li><b>Santo Remédio</b><a href="tel:+551432334811">3233-4811</a></li>
+        <li><b>Síntese Clínica Medica</b><a href="tel:+551432064556">3206-4556</a><a href="tel:+551432064557">3206-4557</a></li>
+        <li><b>Tecnolab Laboratório</b><a href="tel:+551438790802">3879-0802</a></li>
+        <li><b>Tosi Instituto Oftalmológico</b><a href="tel:+551432242115">3224-2115</a></li>
+        <li><b>Viveiros e Graves Odontologia</b><a href="tel:+551432278441">3227-8441</a><a href="tel:+5514991020772">99102-0772</a></li>
+        <li><b>Wellbe Pharma</b><a href="tel:+5514998037926">99803-7926</a></li>
+      </ul>
+    </div>
+  </details>
+</section>
+<aside class="anuncio">
+  <div class="selo">AAPIBR na internet</div>
+  <h2 class="titulo">Acompanhe o antes e depois da reforma pelas redes sociais</h2>
+  <p>Mesmo com a sede fechada durante o recesso, a Associação continua presente nas redes sociais. Por lá, os associados poderão acompanhar os registros de antes e depois da reforma do teto do salão e ver de perto o resultado da obra antes mesmo da volta das atividades.</p>
+  <p>As redes também são o caminho mais rápido para receber os avisos de retorno de cada atividade, as atrações dos primeiros bailes de 2027 e as novidades sobre a excursão ao Guarujá, à medida que forem confirmadas.</p>
+  <p>No Instagram, no Facebook e nas listas de transmissão, a Associação publica a programação, os registros das atividades e os comunicados importantes. Compartilhar as publicações com familiares e amigos ajuda mais pessoas a ficarem por dentro do que acontece.</p>
+  <p>Se tiver dificuldade para acessar as redes, peça ajuda a alguém de confiança ou aproveite o curso Inclusão Digital 40+ para aprender. E, sempre que precisar confirmar uma informação, ligue para a Associação.</p>
+  <div class="botoes">
+    <a class="botao tel" href="https://www.instagram.com/aapibr/">Instagram @aapibr</a>
+    <a class="botao tel" href="https://www.facebook.com/AAPIBR">Facebook</a>
+  </div>
+</aside>
+<aside class="anuncio">
+  <div class="selo">Publicidade</div>
+  <h2 class="titulo">Sua empresa perto de quem faz parte da Associação</h2>
+  <p>O jornal Aposentado em Notícia chega a cada edição a associados, familiares e frequentadores da sede, um público de Bauru e região que valoriza serviços de confiança. Anunciar aqui é uma forma de apresentar sua empresa, seu comércio ou seu serviço a esses leitores.</p>
+  <p>Comece 2027 divulgando sua marca no jornal. Para conhecer as condições de anúncio, entre em contato com a Associação.</p>
+  <a href="https://wa.me/5514981619222"><img src="img/anuncie.jpg" alt="Anuncie no jornal Aposentado em Notícia. Fale com Thiago pelo WhatsApp (14) 98161-9222" loading="lazy"></a>
+</aside>
+<aside class="anuncio">
+  <div class="selo">Associe-se</div>
+  <img src="img/seja-socio.jpg" alt="Seja sócio(a) da Associação dos Aposentados de Bauru" loading="lazy">
+  <a class="botao" href="https://wa.me/551432336437">Quero ser sócio(a)</a>
+</aside>
+</div>
+<footer class="expediente">
+  <img src="img/logo.jpg" alt="AAPIBR">
+  <p><strong>Aposentado em Notícia</strong>: órgão informativo oficial da Associação dos Aposentados, Pensionistas e Idosos de Bauru e Região. Distribuição gratuita. Ano XXIX, n. 215, dezembro de 2026.</p>
+  <p>Fundada em 19/08/1988, declarada de Utilidade Pública Municipal em 24/07/1996, de Utilidade Pública Estadual em 04/11/2004 e de Utilidade Pública Federal em 24/11/2008.</p>
+  <p>Jornalista responsável: Thiago Brandão (MTB 42.456). Redação: Arthur Caires (estagiário de jornalismo). Diagramação e edição: Ingrediente Comunicação.</p>
+  <p>Administração: Rua Júlio Prestes, 1-58, CEP 17010-050, Bauru, SP. Fone/Fax: (14) 3233-6437. CNPJ: 59.992.644/0001-56. aapibr.blogspot.com</p>
+  <p><strong>Diretoria:</strong> Valquiria Pinheiro Valerio, presidente; Magda Regina Glad, vice-presidente; Maria Alice Masseri Mariano, tesoureira; Maria Elisabete Masiero de Almeida Prado, secretária; Marli de Lourdes dos Passos Macieirinha, suplente tesoureira; Elza Marina Temponi, suplente secretária. <strong>Conselho Fiscal:</strong> Marcos Fernando Alves Moreira, presidente; Armando Roberto Alessi da Costa, secretário; Adercio Damaceno e Souza, vogal; Vera Lucia Hungaro Garcia, 1ª suplente; Sheila Monteiro Assencio Damaceno, 2ª suplente; Luiza Aceituno Gomes da Costa, 3ª suplente.</p>
+  <a class="topo" href="#topo">Voltar ao início ↑</a>
+  <a class="topo" href="../">Todas as edições</a>
+</footer>
+
+
+</div>
+
+<script>
+(function(){
+  var html=document.documentElement, k='aen-fonte';
+  var t=parseInt(localStorage.getItem(k)||'19',10);
+  function aplica(){html.style.fontSize=t+'px';try{localStorage.setItem(k,t)}catch(e){}}
+  aplica();
+  document.getElementById('maior').onclick=function(){if(t<28){t+=2;aplica()}};
+  document.getElementById('menor').onclick=function(){if(t>15){t-=2;aplica()}};
+
+  var acima={'1':['04/01','01/02'],'6':['04/01','01/02'],'2':['05/01','02/02'],'7':['05/01','02/02'],'3':['06/01','03/02'],'8':['06/01','03/02'],'4':['07/01','04/02'],'9':['07/01','04/02'],'5':['08/01','05/02'],'0':['08/01','05/02']};
+  var ate={'1':['22/12','25/01'],'2':['23/12','26/01'],'3':['28/12','27/01'],'4':['29/12','28/01'],'5':['30/12','29/01'],'6':['04/01','01/02'],'7':['05/01','02/02'],'8':['06/01','03/02'],'9':['07/01','04/02'],'0':['08/01','05/02']};
+  var bs=document.querySelectorAll('.consulta button'), r=document.getElementById('resultado');
+  bs.forEach(function(b){b.onclick=function(){
+    bs.forEach(function(x){x.setAttribute('aria-pressed','false')}); b.setAttribute('aria-pressed','true');
+    var n=b.textContent, a=acima[n], m=ate[n];
+    r.innerHTML='<strong>Final '+n+'</strong><br>Até 1 salário mínimo: dezembro em '+m[0]+' e janeiro em '+m[1]+'<br>Acima de 1 salário mínimo: dezembro em '+a[0]+' e janeiro em '+a[1];
+  }});
+
+  var busca=document.getElementById('busca'), itens=document.querySelectorAll('#lista-convenios li');
+  function norm(s){return s.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase()}
+  busca.oninput=function(){var q=norm(busca.value);itens.forEach(function(li){li.style.display=norm(li.textContent).indexOf(q)>-1?'':'none'})};
+})();
+</script>
+</body>
+</html>
