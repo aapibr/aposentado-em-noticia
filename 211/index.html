@@ -1,0 +1,632 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aposentado em Notícia | Edição 211 | Abril e Maio de 2026</title>
+<meta name="description" content="Jornal oficial da AAPIBR, Associação dos Aposentados, Pensionistas e Idosos de Bauru e Região. Edição 211, abril e maio de 2026.">
+<meta property="og:title" content="Aposentado em Notícia | Edição 211">
+<meta property="og:description" content="Show de Prêmios reúne associados em tarde de alegria. Leia a edição de abril e maio de 2026.">
+<meta property="og:image" content="img/capa.jpg">
+<meta name="theme-color" content="#2d4f63">
+<style>
+@font-face{font-family:"Literata";src:url(fonts/literata.woff2) format("woff2");font-weight:200 900;font-style:normal;font-display:swap}
+@font-face{font-family:"Literata";src:url(fonts/literata-italic.woff2) format("woff2");font-weight:200 900;font-style:italic;font-display:swap}
+@font-face{font-family:"Montserrat";src:url(fonts/montserrat.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+
+:root{
+  --azul-escuro:#2d4f63;
+  --azul:#2a64a8;
+  --azul-claro:#7cc8ec;
+  --papel:#f4f1ea;
+  --tinta:#1d2429;
+  --cinza:#5b6670;
+  --linha:#d9d3c5;
+  --destaque:#e6f1f7;
+  --creme:#f7f2de;
+  --serif:"Literata","Palatino Linotype",Palatino,Georgia,serif;
+  --sans:"Montserrat","Segoe UI",Roboto,Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{font-size:19px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--papel);color:var(--tinta);font-family:var(--serif);line-height:1.62}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--azul)}
+.jornal{max-width:680px;margin:0 auto;background:#fff;min-height:100vh;box-shadow:0 0 0 1px var(--linha)}
+
+/* barra de leitura */
+.barra{position:sticky;top:0;z-index:10;display:flex;align-items:center;justify-content:space-between;gap:.5rem;
+  background:var(--azul-escuro);color:#fff;padding:.45rem .8rem;font-family:var(--sans);font-size:.72rem}
+.barra a{color:#fff;text-decoration:none;font-weight:600}
+.fonte{display:flex;gap:.35rem}
+.fonte button{font-family:var(--sans);font-weight:800;background:#fff;color:var(--azul-escuro);border:0;border-radius:6px;
+  min-width:44px;min-height:36px;font-size:.8rem;cursor:pointer}
+
+/* cabeçalho */
+.cabecalho img{width:100%}
+.edicao{font-family:var(--sans);font-size:.68rem;font-weight:600;color:#fff;background:#8c8c8c;padding:.4rem .9rem;letter-spacing:.02em}
+
+/* sumário */
+.sumario{padding:1rem 1.1rem 1.2rem;border-bottom:6px solid var(--papel)}
+.sumario h2{font-family:var(--sans);font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;color:var(--cinza);margin:0 0 .6rem}
+.sumario ol{list-style:none;margin:0;padding:0}
+.sumario li{border-top:1px solid var(--linha)}
+.sumario a{display:flex;gap:.7rem;align-items:baseline;padding:.6rem 0;text-decoration:none;color:var(--tinta);font-family:var(--sans);font-weight:600;font-size:.86rem;line-height:1.3}
+.sumario a span{color:var(--azul);font-weight:800;font-size:.7rem;min-width:5.6rem;text-transform:uppercase;letter-spacing:.06em}
+
+/* matérias */
+article,.bloco{padding:1.5rem 1.1rem 1.8rem;border-bottom:6px solid var(--papel)}
+.retranca{display:inline-block;font-family:var(--sans);font-weight:800;font-size:.64rem;letter-spacing:.14em;text-transform:uppercase;
+  color:#fff;background:var(--azul);padding:.25rem .55rem;border-radius:3px;margin-bottom:.7rem}
+h1,h2.titulo{font-family:var(--sans);font-weight:800;line-height:1.18;color:var(--azul-escuro);margin:0 0 .8rem}
+h1{font-size:1.6rem}
+h2.titulo{font-size:1.32rem}
+.linha-fina{font-style:italic;color:var(--cinza);margin:-.3rem 0 1rem;font-size:.95rem}
+figure{margin:0 -1.1rem 1.1rem}
+figure.inteira{margin-left:0;margin-right:0}
+figcaption{font-family:var(--sans);font-size:.62rem;color:var(--cinza);padding:.35rem 1.1rem 0}
+p{margin:0 0 .9rem}
+.capitular::first-letter{float:left;font-family:var(--sans);font-weight:800;color:var(--azul-escuro);font-size:3.3em;line-height:.85;margin:.08em .1em 0 0}
+
+.anote{background:var(--destaque);border-left:5px solid var(--azul-escuro);padding:.9rem 1rem;margin:1.1rem 0;border-radius:0 6px 6px 0}
+.anote h3{font-family:var(--sans);font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;margin:0 0 .5rem;color:var(--azul-escuro)}
+.anote dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:.3rem .8rem;font-size:.92rem}
+.anote dt{font-family:var(--sans);font-weight:800;font-size:.75rem;color:var(--azul-escuro);padding-top:.2rem}
+.anote dd{margin:0}
+.anote ul{margin:0;padding-left:1.1rem}
+
+.botao{display:flex;align-items:center;justify-content:center;gap:.5rem;font-family:var(--sans);font-weight:800;font-size:.9rem;
+  text-decoration:none;color:#fff;background:#1f8f4e;border-radius:10px;padding:.85rem 1rem;margin:.6rem 0;min-height:52px;text-align:center}
+.botao.tel{background:var(--azul-escuro)}
+.botoes{display:grid;grid-template-columns:1fr 1fr;gap:.5rem}
+.botoes .botao{margin:0;font-size:.8rem}
+
+/* presidente */
+.presidente{background:var(--creme)}
+.assinatura{display:flex;gap:.9rem;align-items:center;margin:0 0 1.1rem}
+.assinatura img{width:92px;height:92px;object-fit:cover;border-radius:50%;border:3px solid #fff;box-shadow:0 1px 4px rgba(0,0,0,.2)}
+.assinatura .nome{font-family:var(--sans);font-weight:800;color:var(--azul-escuro);font-size:.9rem;line-height:1.25}
+.assinatura .cargo{font-family:var(--sans);font-size:.7rem;color:var(--cinza)}
+.fecho{font-style:italic;font-weight:600}
+
+/* galeria */
+.galeria{display:grid;grid-template-columns:1fr 1fr;gap:4px;margin:0 -1.1rem 1.1rem}
+.galeria img{width:100%;height:100%;aspect-ratio:1/1;object-fit:cover}
+.galeria img.larga{grid-column:1 / -1;aspect-ratio:16/8}
+
+/* receita */
+.receita{background:var(--creme)}
+.receita h3{font-family:var(--sans);font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;color:var(--azul-escuro);margin:1rem 0 .4rem}
+.receita ul{padding-left:1.2rem;margin:0 0 .8rem}
+
+/* pagamentos */
+.consulta{display:grid;grid-template-columns:repeat(5,1fr);gap:.4rem;margin:.6rem 0 1rem}
+.consulta button{font-family:var(--sans);font-weight:800;font-size:1.1rem;min-height:52px;border:2px solid var(--azul-escuro);
+  background:#fff;color:var(--azul-escuro);border-radius:8px;cursor:pointer}
+.consulta button[aria-pressed="true"]{background:var(--azul-escuro);color:#fff}
+.resultado{min-height:3rem;background:var(--destaque);border-radius:8px;padding:.8rem 1rem;font-size:.95rem;margin-bottom:1.2rem}
+.resultado strong{font-family:var(--sans)}
+table{width:100%;border-collapse:collapse;font-family:var(--sans);font-size:.8rem;margin:0 0 1.2rem}
+caption{text-align:left;font-weight:800;color:var(--azul-escuro);padding:.4rem 0;font-size:.78rem}
+th,td{border-bottom:1px solid var(--linha);padding:.5rem .4rem;text-align:center}
+th{background:var(--azul-escuro);color:#fff;font-weight:600}
+tbody tr:nth-child(even){background:#f7f7f4}
+
+/* benefícios */
+details{border:1px solid var(--linha);border-radius:8px;margin:.6rem 0;background:#fff}
+summary{font-family:var(--sans);font-weight:800;font-size:.86rem;color:var(--azul-escuro);padding:.9rem 1rem;cursor:pointer;min-height:52px}
+details[open] summary{border-bottom:1px solid var(--linha)}
+.det{padding:.4rem 1rem .9rem;font-size:.92rem}
+.busca{width:100%;font-size:1rem;padding:.8rem .9rem;border:2px solid var(--linha);border-radius:8px;font-family:var(--sans);margin:.3rem 0 .6rem}
+.convenios{list-style:none;padding:0;margin:0}
+.convenios li{padding:.6rem 0;border-bottom:1px solid var(--linha);font-size:.9rem;line-height:1.35}
+.convenios li b{display:block;font-family:var(--sans);font-size:.8rem;font-weight:600;margin-bottom:.2rem}
+.convenios a{display:inline-block;margin:.15rem .5rem .15rem 0;padding:.25rem .55rem;border:1px solid var(--azul);border-radius:6px;text-decoration:none;font-family:var(--sans);font-size:.8rem;font-weight:600}
+
+/* anúncios */
+.anuncio{padding:1.1rem 1.1rem 1.4rem;border-bottom:6px solid var(--papel);background:#fafafa}
+.anuncio .selo{font-family:var(--sans);font-size:.58rem;letter-spacing:.14em;text-transform:uppercase;color:var(--cinza);margin-bottom:.4rem}
+.anuncio img{border-radius:6px}
+
+.sorteio .fotos{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:0 0 1rem}
+.sorteio .fotos figure{margin:0}
+.sorteio .fotos figcaption{padding:.3rem 0 0;font-size:.62rem;font-weight:600}
+.ganhadores{font-family:var(--sans);font-weight:800;color:var(--azul-escuro);font-size:.9rem;line-height:1.4;margin:0 0 .9rem}
+
+.expediente{font-family:var(--sans);font-size:.66rem;line-height:1.55;color:var(--cinza);padding:1.4rem 1.1rem 2.4rem;background:#eef0f1}
+.expediente img{width:150px;margin-bottom:.8rem}
+.expediente p{margin:0 0 .6rem}
+.topo{display:block;text-align:center;font-family:var(--sans);font-weight:800;font-size:.75rem;padding:1rem;text-decoration:none}
+
+@media (min-width:700px){ body{padding:1rem 0} }
+/* computador */
+@media (min-width:1000px){
+  html{font-size:20px}
+  body{padding:1.2rem 0}
+  .jornal{max-width:1180px;border-radius:4px;overflow:visible}
+  .conteudo{display:grid;grid-template-columns:minmax(0,1fr) 330px}
+  .conteudo>*{grid-column:1}
+  .conteudo>article,.conteudo>.bloco,.conteudo>.anuncio{padding-left:3rem;padding-right:3rem}
+  .conteudo>article>*,.conteudo>.bloco>*{max-width:40rem}
+  .conteudo figure,.conteudo .galeria{margin-left:0;margin-right:0;max-width:none!important}
+  .conteudo figcaption{padding-left:0}
+  .sumario{grid-column:2;grid-row:1 / span 40;align-self:start;position:sticky;top:3.2rem;
+    border-left:1px solid var(--linha);border-bottom:0;padding:1.4rem 1.4rem}
+  .sumario a{flex-direction:column;gap:.15rem;font-size:.8rem}
+  .sumario a span{min-width:0;font-size:.62rem}
+  .anuncio{text-align:center}
+  .anuncio img{max-width:520px;margin:0 auto}
+  .anuncio .botao,.anuncio .botoes{max-width:520px;margin-left:auto;margin-right:auto}
+  .anuncio p{max-width:520px;margin-left:auto;margin-right:auto;text-align:left}
+  h1{font-size:2.1rem}
+  h2.titulo{font-size:1.6rem}
+  .botoes{max-width:32rem}
+  .botao{max-width:32rem}
+  .expediente{padding-left:3rem;padding-right:3rem;columns:2;column-gap:2.5rem}
+  .expediente img,.expediente .topo{column-span:all}
+}
+
+
+@media print{
+  @page{size:108mm 192mm;margin:0}
+  html{font-size:13px}
+  body{background:#fff}
+  .jornal{box-shadow:none;max-width:none}
+  .barra,.consulta,.resultado,.busca,.topo,.so-tela{display:none!important}
+  details{border:0}
+  details .det{display:block!important}
+  summary{padding:.4rem 0}
+  article,.bloco,.anuncio{break-before:page;border-bottom:0}
+  #capa{break-before:auto}
+  .botao,.botoes{display:none}
+  .anote,figure{break-inside:auto}
+  .sumario{border-bottom:0}
+  table,.assinatura,.convenios li,img{break-inside:avoid}
+  a{text-decoration:none}
+}
+
+/* acréscimos (títulos intermediários, quadros, mural de fotos) */
+h3.inter{font-family:var(--sans);font-weight:800;font-size:.95rem;color:var(--azul-escuro);margin:1.3rem 0 .5rem}
+.credito{font-family:var(--sans);font-size:.62rem;color:var(--cinza);margin-top:-.7rem}
+.mural + .credito{margin-top:.2rem}
+.quadro{background:var(--destaque);border-radius:8px;padding:1rem 1rem .3rem;margin:1.4rem 0 1.2rem}
+.quadro h3{font-family:var(--sans);font-weight:800;font-size:.95rem;color:var(--azul-escuro);margin:0 0 .5rem;line-height:1.3}
+.quadro table{background:#fff}
+td.esq{text-align:left}
+td small{color:var(--cinza)}
+.anote dl+p,.anote p:last-child{margin-bottom:0}
+.anuncio h2.titulo{font-size:1.15rem}
+.datas .anote{margin-top:1rem;text-align:left}
+.anote.empilhado dl{display:block}
+.anote.empilhado dt{font-size:.8rem;padding-top:.7rem}
+.anote.empilhado dt:first-child{padding-top:0}
+.anote.empilhado dd{margin:.15rem 0 0}
+.mural{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:0 -1.1rem 1rem}
+.mural figure{margin:0}
+.mural img{width:100%;aspect-ratio:3/4;object-fit:cover}
+.mural .larga{grid-column:1 / -1}
+.mural .larga img{aspect-ratio:auto}
+.mural figcaption{padding:.3rem .5rem 0;font-size:.6rem}
+.fonte-nota{font-family:var(--sans);font-size:.7rem;color:var(--cinza)}
+@media (min-width:1000px){
+  .conteudo .mural{margin-left:0;margin-right:0;max-width:none!important;grid-template-columns:1fr 1fr 1fr}
+  .mural .larga{grid-column:1 / -1}
+  .mural .larga img{max-height:640px;object-fit:cover;object-position:center 40%;aspect-ratio:auto}
+  .conteudo>.anuncio h2.titulo{max-width:520px;margin-left:auto;margin-right:auto;text-align:left}
+  .datas .anote{max-width:520px;margin-left:auto;margin-right:auto}
+}
+@media print{
+  .mural{grid-template-columns:1fr 1fr}
+  .mural figure{break-inside:avoid}
+  .quadro{break-inside:avoid}
+}
+</style>
+</head>
+<body>
+<div class="jornal">
+<div class="barra">
+  <a href="#sumario">☰ Nesta edição</a>
+  <div class="fonte" aria-label="Tamanho da letra">
+    <button type="button" id="menor" aria-label="Diminuir letra">A−</button>
+    <button type="button" id="maior" aria-label="Aumentar letra">A+</button>
+  </div>
+</div>
+<header class="cabecalho" id="topo">
+  <img src="img/cabecalho.jpg" alt="Aposentado em Notícia, jornal da AAPIBR" width="1400" height="225">
+  <div class="edicao">Ano XXIX · Edição 211 · Abril e Maio de 2026</div>
+</header>
+<div class="conteudo">
+<!-- CAPA -->
+<article id="capa">
+  <span class="retranca">Evento</span>
+  <h1>Show de Prêmios reúne associados em tarde de alegria</h1>
+  <p class="linha-fina">O tradicional Show de Prêmios reuniu associados, familiares e amigos em uma tarde que celebrou o que a associação tem de mais valioso: a convivência.</p>
+  <figure>
+    <img src="img/capa.jpg" alt="Salão da AAPIBR lotado, com associados sentados às mesas durante o Show de Prêmios" width="1400" height="925">
+    <figcaption>Foto: Thiago Brandão</figcaption>
+  </figure>
+  <div class="anote">
+    <h3>Anote</h3>
+    <dl>
+      <dt>Quando</dt><dd>12 de abril, na sede da Associação</dd>
+      <dt>Mais fotos</dt><dd><a href="#galeria">Galeria desta edição</a> e Facebook da AAPIBR</dd>
+    </dl>
+  </div>
+  <p class="capitular">O dia 12 de abril foi marcado por muita animação, expectativa e momentos especiais na Associação. O tradicional Show de Prêmios reuniu associados, familiares e amigos em uma tarde que celebrou o que a associação tem de mais valioso: a convivência.</p>
+  <p>Os prêmios, sempre aguardados com expectativa, trouxeram ainda mais emoção para a tarde. A cada número anunciado, a torcida aumentava, criando uma atmosfera leve, divertida e cheia de energia. Para muitos, além da chance de ganhar, o mais importante foi fazer parte desse momento coletivo.</p>
+  <p>O Show de Prêmios reforça o compromisso da Associação em promover não apenas atividades, mas experiências que fortalecem vínculos, estimulam a participação e valorizam cada associado.</p>
+  <div class="mural">
+    <figure class="larga"><img src="img/show1.jpg" alt="Vista do salão cheio, com associados jogando nas mesas" loading="lazy" width="1317" height="1400"></figure>
+    <figure><img src="img/show2.jpg" alt="Duas associadas posam lado a lado no salão" loading="lazy" width="703" height="733"></figure>
+    <figure><img src="img/show3.jpg" alt="Casal sorri à mesa com cartelas e o globo do bingo" loading="lazy" width="712" height="733"></figure>
+    <figure><img src="img/show4.jpg" alt="Duas associadas mostram os prêmios embalados" loading="lazy" width="709" height="733"></figure>
+    <figure><img src="img/show5.jpg" alt="Associada mostra o prêmio de uma ótica e a cartela" loading="lazy" width="706" height="1145"></figure>
+    <figure><img src="img/show6.jpg" alt="Duas associadas seguram juntas um prêmio" loading="lazy" width="709" height="1143"></figure>
+    <figure><img src="img/show7.jpg" alt="Associada sorri com o prêmio nas mãos" loading="lazy" width="706" height="733"></figure>
+  </div>
+  <p class="credito">Fotos: Thiago Brandão</p>
+  <div class="quadro">
+    <h3>A AAPIBR agradece aos parceiros que doaram os prêmios</h3>
+    <p>Paulo, DGClean, Lemon, Uniserv (Roseli), Confiança Supermercados, Tauste Supermercados, Odontoclean, Produções Artes Gráfica, Valquiria, Osvane, Elisa, Óticas Vitória, Dr. Marcos, Fabiana, Maria Elizabete, Maria Alice, Magda Glad e Ótica Life.</p>
+  </div>
+</article>
+<nav class="sumario" id="sumario">
+  <h2>Nesta edição</h2>
+  <ol>
+    <li><a href="#maes"><span>Homenagem</span>10 de maio, Dia das Mães</a></li>
+    <li><a href="#presidente"><span>Palavra</span>A Associação é um espaço de encontro</a></li>
+    <li><a href="#saude"><span>Saúde</span>A importância dos exames regulares</a></li>
+    <li><a href="#pilates"><span>Movimento</span>Pilates em expansão, com sala nova</a></li>
+    <li><a href="#excursao"><span>Viagens</span>Excursão de agosto</a></li>
+    <li><a href="#bailes"><span>Bailes</span>Música e alegria às sextas</a></li>
+    <li><a href="#receita"><span>Receita</span>Suco natural energético</a></li>
+    <li><a href="#sorteio"><span>Sorteio</span>Ganhadores da cesta básica</a></li>
+    <li><a href="#pagamentos"><span>Serviço</span>Datas de pagamento do INSS</a></li>
+    <li><a href="#galeria"><span>Fotos</span>Mais fotos do Show de Prêmios</a></li>
+    <li><a href="#beneficios"><span>Benefícios</span>Convênios e telefones</a></li>
+  </ol>
+</nav>
+<!-- DIA DAS MÃES -->
+<article id="maes">
+  <span class="retranca">Homenagem</span>
+  <h2 class="titulo">10 de maio, Dia das Mães</h2>
+  <figure>
+    <img src="img/maes.jpg" alt="Mulher jovem abraça por trás uma senhora idosa, as duas sorrindo em um jardim" loading="lazy" width="1400" height="780">
+    <figcaption>Foto: Freepik</figcaption>
+  </figure>
+  <p class="capitular">Para nossas associadas, o Dia das Mães não representa apenas uma data comemorativa, mas o reconhecimento de décadas de dedicação que moldaram o presente de Bauru. Ser mãe, na maturidade, é exercer o papel de guardiã da memória e dos valores que sustentam as próximas gerações.</p>
+  <p>Prestamos nossa homenagem àquelas que equilibraram trabalho, educação e cuidado, e que hoje desfrutam do direito de ver seus frutos crescerem. Mais do que afeto, celebramos a força e a persistência histórica de cada mãe desta Associação.</p>
+</article>
+<!-- PALAVRA DA PRESIDENTE -->
+<article id="presidente" class="presidente">
+  <span class="retranca">Palavra da Presidente</span>
+  <div class="assinatura">
+    <img src="img/presidente.jpg" alt="Valquíria P. Valério" width="708" height="786">
+    <div><div class="nome">Valquíria P. Valério</div><div class="cargo">Presidente da AAPIBR</div></div>
+  </div>
+  <p class="capitular">Iniciamos mais um período com a certeza de que o que construímos juntos vai muito além das atividades do dia a dia. A Associação é, acima de tudo, um espaço de encontro, onde histórias se cruzam, amizades se fortalecem e a vida ganha mais significado através da convivência.</p>
+  <p>Os encontros presenciais têm um papel essencial nesse processo. Cada evento, cada baile, cada atividade realizada é uma oportunidade de aproximar pessoas, compartilhar momentos e fortalecer o sentimento de pertencimento que tanto valorizamos.</p>
+  <p>O nosso Show de Prêmios, realizado no dia 12/04, foi um sucesso. Quero agradecer muito a todos que compareceram e aos doadores dos prêmios. A relação dos doadores você confere <a href="#capa">na matéria de capa</a>.</p>
+  <p>Temos acompanhado, com muita alegria, o crescimento das nossas atividades e a participação cada vez mais ativa dos associados. Isso mostra que estamos no caminho certo: oferecendo não apenas serviços, mas experiências que fazem bem para o corpo, para a mente e para o coração.</p>
+  <p>Nada disso seria possível sem o envolvimento de cada um de vocês. A presença, o carinho e a confiança dos nossos associados são o que dão vida à Associação todos os dias. É essa participação que nos motiva a seguir ampliando projetos, criando novas oportunidades e buscando sempre melhorar.</p>
+  <p>Seguimos firmes ao longo do ano, com uma programação pensada com cuidado, responsabilidade e, principalmente, com o compromisso de continuar sendo um espaço de acolhimento, cuidado e convivência.</p>
+  <p>Contamos com vocês para continuar construindo essa história juntos.</p>
+  <p class="fecho">Com carinho, um grande abraço a todos. Valquíria P. Valério, Presidente da AAPIBR</p>
+</article>
+<!-- SAÚDE -->
+<article id="saude">
+  <span class="retranca">Saúde</span>
+  <h2 class="titulo">Cuidar da saúde também é prevenir: a importância dos exames regulares</h2>
+  <figure>
+    <img src="img/saude.jpg" alt="Médico ausculta com o estetoscópio uma paciente idosa sorridente" loading="lazy" width="1353" height="902">
+    <figcaption>Foto: Freepik</figcaption>
+  </figure>
+  <p class="capitular">Manter a saúde em dia vai muito além de procurar atendimento quando surge algum sintoma. A prevenção é uma das formas mais eficazes de garantir qualidade de vida, especialmente na terceira idade.</p>
+  <p>Os check-ups ao longo do ano permitem acompanhar o funcionamento do organismo, identificar possíveis alterações precocemente e iniciar cuidados antes que pequenos problemas se tornem mais sérios. Por isso, manter uma rotina de exames e consultas é essencial.</p>
+  <p>O acompanhamento médico contínuo também faz toda a diferença. Consultas regulares ajudam a monitorar condições já existentes, ajustar tratamentos e orientar hábitos mais saudáveis no dia a dia. Mesmo quando tudo parece bem, o cuidado precisa continuar.</p>
+  <p>Entre os cuidados básicos, medir a pressão arterial, realizar exames de sangue e acompanhar batimentos cardíacos são atitudes simples, mas fundamentais. Esses indicadores ajudam a prevenir e controlar doenças como hipertensão, diabetes e problemas cardiovasculares.</p>
+  <p>A frequência dos exames pode variar de acordo com a idade e as condições de cada pessoa, mas, de forma geral, é recomendado realizar avaliações periódicas ao longo do ano, sempre com orientação profissional.</p>
+  <p>Na Associação, os associados contam com convênios e serviços que facilitam esse cuidado, oferecendo acesso a consultas, exames e profissionais de saúde com mais praticidade e economia.</p>
+  <p>Cuidar da saúde é um compromisso diário, e a prevenção é o melhor caminho para viver com mais tranquilidade, autonomia e bem-estar.</p>
+  <a class="botao tel" href="#beneficios">Ver convênios de saúde</a>
+</article>
+<!-- PILATES -->
+<article id="pilates">
+  <span class="retranca">Movimento</span>
+  <h2 class="titulo">Pilates em expansão: novas turmas e benefícios para o corpo e a mente</h2>
+  <div class="galeria">
+    <img src="img/pilates1.jpg" alt="Alunos na sala de Pilates Solo, com bolas de exercício coloridas no chão" loading="lazy" width="1024" height="946">
+    <img src="img/pilates2.jpg" alt="Turma de alunas sorridentes posa com espaguetes de piscina coloridos" loading="lazy" width="1270" height="1174">
+  </div>
+  <p class="so-tela credito">Fotos: Marcelo Ribamar</p>
+  <p class="capitular">O Pilates vem ganhando cada vez mais espaço na Associação, e não é por acaso. A atividade, que já fazia parte da rotina de muitos associados, agora entra em uma nova fase, com ampliação das turmas e a inauguração de uma sala exclusiva para o Pilates Solo, pensada para oferecer mais conforto e qualidade nas aulas.</p>
+  <p>O crescimento da procura mostra o quanto o Pilates tem contribuído para o bem-estar dos participantes. Com exercícios adaptados e acompanhamento profissional, a prática atende diferentes perfis, respeitando os limites de cada um e promovendo evolução de forma segura.</p>
+  <p>Uma das novidades é a chegada do Pilates Dance, uma modalidade que combina movimentos do Pilates com ritmo e leveza, tornando as aulas ainda mais dinâmicas e motivadoras. A proposta é unir cuidado com o corpo e momentos de descontração, incentivando uma rotina ativa de forma prazerosa.</p>
+  <p>Entre os principais benefícios do Pilates estão a melhora da mobilidade, do equilíbrio e da postura, além do fortalecimento muscular e da redução de dores. A prática também contribui para a respiração, a concentração e a qualidade de vida como um todo.</p>
+  <p>Mais do que uma atividade física, o Pilates na Associação tem se consolidado como um momento de cuidado, conexão e valorização da saúde em todas as fases da vida.</p>
+  <p>Informações sobre horários das aulas e vagas pelo nosso telefone/WhatsApp (14) 3233-6437.</p>
+  <a class="botao" href="https://wa.me/551432336437">Informações pelo WhatsApp (14) 3233-6437</a>
+</article>
+<aside class="anuncio">
+  <div class="selo">Parceria</div>
+  <img src="img/anuncio-vidatop.jpg" alt="Vida Top Saúde. Médicos capacitados, menor período de carência e muito mais! Adquira agora o seu Vida Top + Saúde com 50% de desconto na taxa de adesão. Uma união pensada em você. Mais informações (14) 3233-6437" loading="lazy" width="1080" height="1359">
+  <a class="botao tel" href="tel:+551432336437">Mais informações (14) 3233-6437</a>
+</aside>
+<!-- EXCURSÃO -->
+<article id="excursao">
+  <span class="retranca">Viagens</span>
+  <h2 class="titulo">Excursão de agosto: prepare-se para viver dias especiais</h2>
+  <figure class="inteira">
+    <img src="img/anuncio-viagem.jpg" alt="Vem viajar com a AAPIBR! Venha aproveitar dias especiais em Águas de Lindóia, Monte Sião e Serra Negra. De 07 a 09 de agosto, saída às 7h e retorno às 14h, Hotel Mantovani. R$ 1.200, parcelamento em até 4x sem juros. Garanta sua vaga: (14) 3233-6437" loading="lazy" style="max-width:min(100%,520px);margin:0 auto" width="1080" height="1350">
+  </figure>
+  <div class="anote">
+    <h3>Anote</h3>
+    <dl>
+      <dt>Destinos</dt><dd>Águas de Lindóia, Monte Sião e Serra Negra</dd>
+      <dt>Quando</dt><dd>7 a 9 de agosto, saída da Associação às 7h e retorno previsto para as 14h do domingo</dd>
+      <dt>Hotel</dt><dd>Hotel Mantovani, com pensão completa</dd>
+      <dt>Valor</dt><dd>R$ 1.200, em até 4 vezes sem juros</dd>
+    </dl>
+  </div>
+  <p class="capitular">A Associação já está com tudo preparado para a próxima viagem, e as expectativas são as melhores. Em agosto, os associados terão a oportunidade de participar de uma excursão para Águas de Lindóia, Monte Sião e Serra Negra, três destinos conhecidos pelo clima agradável, opções de lazer e momentos de descanso.</p>
+  <p>A viagem será realizada de 07 a 09 de agosto, com saída da Associação às 7h e retorno previsto para as 14h do domingo. A programação foi pensada para oferecer conforto e tranquilidade, com hospedagem no Hotel Mantovani e pensão completa, incluindo café da manhã, almoço e jantar.</p>
+  <p>Além de conhecer novos lugares, a proposta é proporcionar dias de convivência, troca de experiências e momentos que fazem bem. Viajar em grupo traz mais segurança, praticidade e a oportunidade de aproveitar cada instante em boa companhia.</p>
+  <p>As vagas são limitadas, e os interessados já podem garantir sua participação. Os pagamentos são facilitados, com opções que permitem organização e planejamento.</p>
+  <p>Mais do que uma viagem, é um convite para sair da rotina e viver dias leves, agradáveis e cheios de boas lembranças.</p>
+  <div class="botoes">
+    <a class="botao" href="https://wa.me/551432336437">Reservar pelo WhatsApp</a>
+    <a class="botao tel" href="tel:+551432336437">Ligar (14) 3233-6437</a>
+  </div>
+</article>
+<!-- BAILES -->
+<article id="bailes">
+  <span class="retranca">Convivência</span>
+  <h2 class="titulo">Bailes seguem movimentando a Associação com música e alegria</h2>
+  <div class="galeria">
+    <img src="img/baile1.jpg" alt="Pista de dança cheia, iluminada por luzes coloridas" loading="lazy" width="540" height="888">
+    <img src="img/baile2.jpg" alt="Músico toca sanfona durante o baile" loading="lazy" width="540" height="888">
+  </div>
+  <p class="so-tela credito">Fotos: Marcelo Ribamar</p>
+  <p class="capitular">Os bailes continuam sendo um dos momentos mais esperados na rotina da Associação. Mais do que eventos, eles representam encontros marcados por música, descontração e, principalmente, convivência.</p>
+  <p>Os bailes semanais seguem movimentando a agenda, oferecendo uma programação constante para quem gosta de dançar e aproveitar bons momentos em grupo. Essa regularidade fortalece os vínculos entre os participantes e cria uma rotina saudável de socialização.</p>
+  <p>A dança, além de prazerosa, também traz benefícios importantes para a saúde. Contribui para o equilíbrio, coordenação motora, mobilidade e até para a saúde emocional, ajudando a reduzir o estresse e estimular o bem-estar.</p>
+  <p>Os registros fotográficos desses momentos mostram exatamente isso: sorrisos, energia e a alegria de estar junto. São lembranças que reforçam o valor de cada encontro e a importância de manter a vida ativa.</p>
+  <p>Na Associação, os bailes seguem como um espaço de expressão, movimento e conexão, onde cada passo também representa mais qualidade de vida.</p>
+  <a class="botao" href="https://wa.me/551432336437">Informações pelo WhatsApp (14) 3233-6437</a>
+</article>
+<!-- RECEITA -->
+<article id="receita" class="receita">
+  <span class="retranca">Receitas da AAPIBR</span>
+  <h2 class="titulo">Suco natural energético</h2>
+  <p class="linha-fina">Com a chegada do outono, manter uma alimentação equilibrada e refrescante continua sendo importante para garantir energia e bem-estar ao longo do dia. Uma ótima opção é investir em bebidas naturais, práticas e nutritivas.</p>
+  <p>O suco natural energético é uma alternativa simples, saborosa e rica em nutrientes, ideal para começar o dia ou complementar os lanches.</p>
+  <h3>Ingredientes</h3>
+  <ul>
+    <li>1 copo de água de coco</li>
+    <li>1 fatia de abacaxi</li>
+    <li>1 colher de chá de gengibre ralado</li>
+    <li>Suco de ½ limão</li>
+    <li>1 colher de sopa de mel (opcional)</li>
+    <li>Hortelã a gosto</li>
+  </ul>
+  <h3>Modo de preparo</h3>
+  <p>Bata todos os ingredientes no liquidificador até obter uma mistura homogênea. Sirva gelado.</p>
+  <p>Além de refrescante, essa combinação ajuda na hidratação, contribui para a digestão e oferece mais disposição para as atividades do dia a dia.</p>
+  <p>Pequenas escolhas fazem diferença na rotina. Incluir opções naturais e equilibradas na alimentação é um passo importante para cuidar da saúde de forma simples e contínua.</p>
+</article>
+<!-- SORTEIO -->
+<article id="sorteio" class="sorteio">
+  <span class="retranca">Sorteio da cesta básica</span>
+  <h2 class="titulo">Conheça os ganhadores desta edição</h2>
+  <div class="fotos">
+    <figure><img src="img/sorteio1.jpg" alt="Odília Delmont sentada ao lado da cesta básica" loading="lazy" width="747" height="856"><figcaption>Odília Delmont</figcaption></figure>
+    <figure><img src="img/sorteio2.jpg" alt="Wilson Vergílio Nava em pé ao lado da cesta básica" loading="lazy" width="954" height="1086"><figcaption>Wilson Vergílio Nava</figcaption></figure>
+  </div>
+  <p>A cada dois meses, a AAPIBR faz sorteio de uma cesta básica entre os associados. Desta vez, os ganhadores foram:</p>
+  <p class="ganhadores">Odília Delmont<br>Wilson Vergílio Nava</p>
+  <p>Para participar do sorteio é fácil: a cada mensalidade paga na sede da Associação ou, na apresentação do recibo do banco na secretaria, o associado recebe um cupom que deve ser preenchido e depositado na urna azul, que fica à disposição na entrada da Associação dos Aposentados de Bauru.</p>
+</article>
+<!-- PAGAMENTOS -->
+<article id="pagamentos">
+  <span class="retranca">Serviço</span>
+  <h2 class="titulo">Calendário do INSS: benefícios de abril e maio</h2>
+  <p>Confira a agenda de pagamentos da sua aposentadoria para os meses de abril e maio de 2026. A data de cada pessoa depende do valor do benefício e do último número do cartão, sem considerar o dígito que vem depois do traço.</p>
+  <p class="so-tela">Toque no último número do seu cartão de benefício (sem contar o dígito depois do traço) para ver suas datas.</p>
+  <div class="consulta so-tela" role="group" aria-label="Final do benefício">
+    <button type="button">1</button><button type="button">2</button><button type="button">3</button><button type="button">4</button><button type="button">5</button>
+    <button type="button">6</button><button type="button">7</button><button type="button">8</button><button type="button">9</button><button type="button">0</button>
+  </div>
+  <div class="resultado so-tela" id="resultado" aria-live="polite">Escolha um número acima.</div>
+  <table id="t-ate">
+    <caption>Quem recebe até um salário mínimo</caption>
+    <thead><tr><th>Final</th><th>Abr/2026</th><th>Mai/2026</th></tr></thead>
+    <tbody>
+      <tr><td>1</td><td>24/04</td><td>25/05</td></tr>
+      <tr><td>2</td><td>27/04</td><td>26/05</td></tr>
+      <tr><td>3</td><td>28/04</td><td>27/05</td></tr>
+      <tr><td>4</td><td>29/04</td><td>28/05</td></tr>
+      <tr><td>5</td><td>30/04</td><td>29/05</td></tr>
+      <tr><td>6</td><td>04/05</td><td>01/06</td></tr>
+      <tr><td>7</td><td>05/05</td><td>02/06</td></tr>
+      <tr><td>8</td><td>06/05</td><td>03/06</td></tr>
+      <tr><td>9</td><td>07/05</td><td>05/06</td></tr>
+      <tr><td>0</td><td>08/05</td><td>08/06</td></tr>
+    </tbody>
+  </table>
+  <table id="t-acima">
+    <caption>Quem recebe acima de um salário mínimo</caption>
+    <thead><tr><th>Final</th><th>Abr/2026</th><th>Mai/2026</th></tr></thead>
+    <tbody>
+      <tr><td>1 e 6</td><td>04/05</td><td>01/06</td></tr>
+      <tr><td>2 e 7</td><td>05/05</td><td>02/06</td></tr>
+      <tr><td>3 e 8</td><td>06/05</td><td>03/06</td></tr>
+      <tr><td>4 e 9</td><td>07/05</td><td>05/06</td></tr>
+      <tr><td>5 e 0</td><td>08/05</td><td>08/06</td></tr>
+    </tbody>
+  </table>
+  <p class="fonte-nota">Fonte: calendário de pagamentos do INSS publicado na edição impressa. A data exata do seu benefício também pode ser consultada no aplicativo ou no site Meu INSS e pela central 135.</p>
+</article>
+
+<!-- GALERIA -->
+<article id="galeria">
+  <span class="retranca">Fotos do mês</span>
+  <h2 class="titulo">Show de Prêmios</h2>
+  <p class="capitular">Confira mais registros da tarde de 12 de abril, com os prêmios doados pelos parceiros e os associados que levaram os presentes para casa.</p>
+  <div class="mural">
+    <figure class="larga"><img src="img/premios.jpg" alt="Mesa com os prêmios do sorteio: eletrodomésticos, cestas e presentes embalados" loading="lazy" width="1400" height="774"></figure>
+    <figure><img src="img/galeria1.jpg" alt="Associada mostra o prêmio" loading="lazy" width="553" height="482"></figure>
+    <figure><img src="img/galeria2.jpg" alt="Duas associadas com o prêmio embalado" loading="lazy" width="558" height="482"></figure>
+    <figure><img src="img/galeria3.jpg" alt="Associada de blusa rosa com uma caixa de prêmio" loading="lazy" width="561" height="481"></figure>
+    <figure><img src="img/galeria4.jpg" alt="Associada sorri com o prêmio nas mãos" loading="lazy" width="555" height="481"></figure>
+    <figure><img src="img/galeria5.jpg" alt="Duas associadas mostram o prêmio" loading="lazy" width="560" height="464"></figure>
+    <figure><img src="img/galeria6.jpg" alt="Associada segura o prêmio embalado em celofane" loading="lazy" width="559" height="464"></figure>
+    <figure><img src="img/galeria7.jpg" alt="Associada de óculos com o prêmio" loading="lazy" width="551" height="463"></figure>
+    <figure><img src="img/galeria8.jpg" alt="Associada de blusa de bolinhas com o prêmio" loading="lazy" width="554" height="462"></figure>
+    <figure><img src="img/galeria9.jpg" alt="Associada sorri com o prêmio nas mãos" loading="lazy" width="564" height="473"></figure>
+    <figure><img src="img/galeria10.jpg" alt="Duas associadas com um prêmio decorado" loading="lazy" width="556" height="473"></figure>
+    <figure><img src="img/galeria11.jpg" alt="Associado de boné com a lixeira de pedal que ganhou" loading="lazy" width="559" height="463"></figure>
+    <figure><img src="img/galeria12.jpg" alt="Associada com o prêmio embalado em amarelo" loading="lazy" width="559" height="481"></figure>
+    <figure><img src="img/galeria13.jpg" alt="Associada de blusa vermelha com o prêmio" loading="lazy" width="560" height="467"></figure>
+    <figure><img src="img/galeria14.jpg" alt="Associada sorri com o prêmio e a cartela" loading="lazy" width="556" height="463"></figure>
+  </div>
+  <p class="credito">Fotos: Thiago Brandão. Mais fotos no Facebook da AAPIBR.</p>
+</article>
+<!-- BENEFÍCIOS -->
+<section class="bloco" id="beneficios">
+  <span class="retranca">Benefícios da AAPIBR</span>
+  <h2 class="titulo">Atendimentos, cursos e convênios para os associados</h2>
+  <details open>
+    <summary>Atendimento médico na sede</summary>
+    <div class="det"><p>Clínica Geral e Cardiologista: Dr. Marcelo Bressan, às quintas-feiras, a partir das 8h. Fisioterapeutas Fabiane Ascencio e Daiane Vicente.</p>
+    <a class="botao tel" href="tel:+551432336437">Agendar (14) 3233-6437</a></div>
+  </details>
+  <details>
+    <summary>Atendimento especializado na sede</summary>
+    <div class="det"><p>Acupuntura, Drenagem Linfática Manual, Podologia, Nutricionista, Massagem Relaxante, Fisioterapia e Limpeza de Pele. Consulta de preços e agendamento pelo telefone (14) 3233-6437.</p></div>
+  </details>
+  <details>
+    <summary>Cursos e salão de beleza</summary>
+    <div class="det">
+      <p><strong>Cursos:</strong> aulas de pilates, treinamento funcional, inglês, informática, smartphone, pilates dance e zumba. Inscrições: (14) 3233-6437.</p>
+      <p><strong>Salão de beleza:</strong> cabeleireira unissex, manicure e pedicure. Horário: das 8h às 17h (segunda a sexta-feira). Agendamento pelo fone (14) 3233-6437.</p>
+    </div>
+  </details>
+  <details open>
+    <summary>Novo convênio: Academia Guaraná Club</summary>
+    <div class="det">
+      <img src="img/guarana.jpg" alt="Fachada da Academia Guaraná Club" loading="lazy" style="border-radius:6px;margin-bottom:.7rem" width="656" height="382">
+      <p>Aulas de musculação, hidroginástica e natação, com condições especiais para os associados da AAPIBR.</p>
+      <ul class="convenios">
+        <li><b>Sede Santa Luzia, R. Ernesto Monte, 4-32</b><a href="https://wa.me/5514999026281">WhatsApp 99902-6281</a></li>
+        <li><b>Sede Bela Vista, R. Hildebrando de Carvalho, 9-46</b><a href="https://wa.me/5514999022448">WhatsApp 99902-2448</a></li>
+      </ul>
+    </div>
+  </details>
+  <details>
+    <summary>Convênios de saúde com preços reduzidos (47)</summary>
+    <div class="det">
+      <p>Consultas e exames com preços reduzidos. Os números são de Bauru (DDD 14).</p>
+      <input class="busca so-tela" id="busca" type="search" placeholder="Procurar: dentista, ótica, psicóloga..." aria-label="Procurar convênio">
+      <ul class="convenios" id="lista-convenios">
+        <li><b>A Medicinal</b><a href="tel:+551431041321">3104-1321</a><a href="tel:+551432264757">3226-4757</a><a href="tel:+5514997033274">99703-3274</a></li>
+        <li><b>Acesso Saúde</b><a href="tel:+551432085559">3208-5559</a><a href="tel:+5514991565252">99156-5252</a></li>
+        <li><b>Avenida Foto e Vídeo</b><a href="tel:+551438799798">3879-9798</a></li>
+        <li><b>Cássio Andrade massagem terapêutica</b><a href="tel:+5514988262223">98826-2223</a><a href="tel:+5514997912223">99791-2223</a></li>
+        <li><b>CDA Medicina Diagnóstica</b><a href="tel:+551431021300">3102-1300</a></li>
+        <li><b>Centro Médico Azarias</b><a href="tel:+551432242323">3224-2323</a></li>
+        <li><b>Cirurgiã dentista Marta Liporacci</b><a href="tel:+551430164762">3016-4762</a><a href="tel:+5514996044654">99604-4654</a></li>
+        <li><b>Clínica da Cidade Bauru</b><a href="tel:+551421093970">2109-3970</a><a href="tel:+5514991783191">99178-3191</a></li>
+        <li><b>Clínica de Med. Nuclear de Bauru (Cintilografia)</b><a href="tel:+551433665500">3366-5500</a></li>
+        <li><b>Clínica Dermatológica</b><a href="tel:+551432231144">3223-1144</a></li>
+        <li><b>Clínica do PET</b><a href="tel:+5514996463315">99646-3315</a></li>
+        <li><b>Clinica Salute, Dra Mirian Tobias</b><a href="tel:+551432066330">3206-6330</a></li>
+        <li><b>Clínica Terra</b><a href="tel:+551438799005">3879-9005</a><a href="tel:+551438799006">3879-9006</a></li>
+        <li><b>Clisound Fonoaudiologia</b><a href="tel:+551432344142">3234-4142</a></li>
+        <li><b>Dentelie Odontologia</b><a href="tel:+551440097777">4009-7777</a><a href="tel:+5514981205859">98120-5859</a></li>
+        <li><b>Dentista Luiz Tagliani Neto</b><a href="tel:+551430168285">3016-8285</a><a href="tel:+5514988245970">98824-5970</a></li>
+        <li><b>Dra. Maria Moura, fitoterapeuta</b><a href="tel:+551432327090">3232-7090</a><a href="tel:+5514997547090">99754-7090</a></li>
+        <li><b>Duke Centro Médico, Dr. Agnaldo Miranda</b><a href="tel:+551432437609">3243-7609</a></li>
+        <li><b>Escola de Inglês Wizard</b><a href="tel:+551432341005">3234-1005</a><a href="tel:+551432341682">3234-1682</a></li>
+        <li><b>Espaço Atividade, Fisioterapia Aquática</b><a href="tel:+551430104398">3010-4398</a><a href="tel:+5514998114469">99811-4469</a></li>
+        <li><b>Essencial Aparelhos Auditivos</b><a href="tel:+5514998931825">99893-1825</a><a href="tel:+5514991093988">99109-3988</a></li>
+        <li><b>Fisioterapeuta domiciliar Fátima Arruda</b><a href="tel:+5514991376562">99137-6562</a></li>
+        <li><b>Ginecologista Adriana Maia de Almeida Martinez</b><a href="tel:+551432277103">3227-7103</a></li>
+        <li><b>Grupo Binaural Aparelhos Auditivos</b><a href="tel:+551432232621">3223-2621</a></li>
+        <li><b>Instituto de Olhos Sta. Luzia</b><a href="tel:+551432345237">3234-5237</a></li>
+        <li><b>Magistral Pharma, farmácia de manipulação</b><a href="tel:+551433125051">3312-5051</a><a href="tel:+5514998179346">99817-9346</a></li>
+        <li><b>Miriam Belancieri, aulas de teclado / informática</b><a href="tel:+5514981302271">98130-2271</a></li>
+        <li><b>Nancy Irie Tanaca, Psicóloga</b><a href="tel:+5514998345027">99834-5027</a></li>
+        <li><b>Nucleon Medicina Nuclear</b><a href="tel:+551432450373">3245-0373</a><a href="tel:+5514998703003">99870-3003</a></li>
+        <li><b>Odontoclinic</b><a href="tel:+551432457624">3245-7624</a><a href="tel:+5514981223097">98122-3097</a></li>
+        <li><b>Oftalmologista Renato Silva</b><a href="tel:+551432237730">3223-7730</a></li>
+        <li><b>Óptica Vitória</b><a href="tel:+5514998395352">99839-5352</a></li>
+        <li><b>Óticas Diniz</b><a href="tel:+551432080817">3208-0817</a></li>
+        <li><b>Pharmacia Specifica</b><a href="tel:+551431043355">3104-3355</a></li>
+        <li><b>Psicóloga Deize Franco de Toledo</b><a href="tel:+5514998344292">99834-4292</a></li>
+        <li><b>Psicóloga Elizabete Kurozawa</b><a href="tel:+5514997121866">99712-1866</a></li>
+        <li><b>Psicóloga Rita de Cássia Bueno Luzia</b><a href="tel:+5514991261553">99126-1553</a></li>
+        <li><b>Radiologia 3D</b><a href="tel:+551432231243">3223-1243</a><a href="tel:+551432451245">3245-1245</a></li>
+        <li><b>Sabor de Família Congelados</b><a href="tel:+5514998080019">99808-0019</a></li>
+        <li><b>Salutar Laboratório, análises clínicas</b><a href="tel:+551432431999">3243-1999</a><a href="tel:+5514981108846">98110-8846</a></li>
+        <li><b>Santiago Laboratório de análises clínicas</b><a href="tel:+551432270353">3227-0353</a></li>
+        <li><b>Santo Remédio Farmácia de Manipulação</b><a href="tel:+551432334811">3233-4811</a></li>
+        <li><b>Síntese Clínica Médica</b><a href="tel:+551432064556">3206-4556</a><a href="tel:+551432064557">3206-4557</a></li>
+        <li><b>Tecnolab Laboratório</b><a href="tel:+551438790802">3879-0802</a></li>
+        <li><b>Tosi Instituto Oftalmológico</b><a href="tel:+551432242115">3224-2115</a></li>
+        <li><b>Viveiros &amp; Graves, Odontologia</b><a href="tel:+551432278441">3227-8441</a><a href="tel:+5514991020772">99102-0772</a></li>
+        <li><b>Wellbe Pharma, Farmácia de Manipulação</b><a href="tel:+5514998037926">99803-7926</a></li>
+      </ul>
+    </div>
+  </details>
+</section>
+<aside class="anuncio">
+  <div class="selo">AAPIBR na internet</div>
+  <h2 class="titulo">Siga a Associação nas redes sociais</h2>
+  <p>Quer ficar por dentro das novidades da Associação dos Aposentados de Bauru? É fácil! Siga a nossa página do Facebook e o perfil @aapibr no Instagram. Curta, comente e compartilhe as nossas publicações. Contamos com a participação de todos!</p>
+  <div class="botoes">
+    <a class="botao tel" href="https://www.instagram.com/aapibr/">Instagram @aapibr</a>
+    <a class="botao tel" href="https://www.facebook.com/AAPIBR">Facebook</a>
+  </div>
+</aside>
+<aside class="anuncio">
+  <div class="selo">Publicidade</div>
+  <a href="https://wa.me/5514981619222"><img src="img/anuncie.jpg" alt="Anuncie no jornal Aposentado em Notícia! Como uma mídia segmentada ao público idoso, aposentado e pensionista, o jornal Aposentado em Notícia se apresenta como uma ótima oportunidade de propaganda para o seu negócio. Saiba mais como anunciar entrando em contato pelo WhatsApp com Thiago, jornalista da AAPIBR, (14) 98161-9222" loading="lazy" width="961" height="1400"></a>
+  <a class="botao" href="https://wa.me/5514981619222">Anunciar: WhatsApp (14) 98161-9222</a>
+</aside>
+</div>
+<footer class="expediente">
+  <img src="img/logo.jpg" alt="AAPIBR" width="600" height="390">
+  <p><strong>Aposentado em Notícia</strong>: órgão informativo oficial da Associação dos Aposentados, Pensionistas e Idosos de Bauru e Região. Distribuição gratuita. Ano XXIX, n. 211, abril e maio de 2026.</p>
+  <p>Fundada em 19/08/1988, declarada de Utilidade Pública Municipal em 24/07/1996, de Utilidade Pública Estadual em 04/11/2004 e de Utilidade Pública Federal em 24/11/2008.</p>
+  <p>Jornalista responsável: Thiago Brandão (MTB 42.456). Redação: Arthur Caires (estagiário de jornalismo). Diagramação e edição: Ingrediente Comunicação.</p>
+  <p>Administração: Rua Júlio Prestes, 1-58, CEP 17010-050, Bauru, SP. Fone/Fax: (14) 3233-6437. CNPJ: 59.992.644/0001-56. aapibr.blogspot.com</p>
+  <p><strong>Diretoria:</strong> Valquiria Pinheiro Valerio, presidente; Magda Regina Glad, vice-presidente; Maria Alice Masseri Mariano, tesoureira; Maria Elisabete Masiero de Almeida Prado, secretária; Marli de Lourdes dos Passos Macieirinha, suplente tesoureira; Elza Marina Temponi, suplente secretária. <strong>Conselho Fiscal:</strong> Marcos Fernando Alves Moreira, presidente; Armando Roberto Alessi da Costa, secretário; Adercio Damaceno e Souza, vogal; Vera Lucia Hungaro Garcia, 1ª suplente; Sheila Monteiro Assencio Damaceno, 2ª suplente; Luiza Aceituno Gomes da Costa, 3ª suplente.</p>
+  <a class="topo" href="#topo">Voltar ao início ↑</a>
+  <a class="topo" href="../">Todas as edições</a>
+</footer>
+</div>
+<script>
+(function(){
+  var html=document.documentElement, k='aen-fonte';
+  var t=parseInt(localStorage.getItem(k)||'19',10);
+  function aplica(){html.style.fontSize=t+'px';try{localStorage.setItem(k,t)}catch(e){}}
+  aplica();
+  document.getElementById('maior').onclick=function(){if(t<28){t+=2;aplica()}};
+  document.getElementById('menor').onclick=function(){if(t>15){t-=2;aplica()}};
+
+  var acima={"1": ["04/05", "01/06"], "6": ["04/05", "01/06"], "2": ["05/05", "02/06"], "7": ["05/05", "02/06"], "3": ["06/05", "03/06"], "8": ["06/05", "03/06"], "4": ["07/05", "05/06"], "9": ["07/05", "05/06"], "5": ["08/05", "08/06"], "0": ["08/05", "08/06"]};
+  var ate={"1": ["24/04", "25/05"], "2": ["27/04", "26/05"], "3": ["28/04", "27/05"], "4": ["29/04", "28/05"], "5": ["30/04", "29/05"], "6": ["04/05", "01/06"], "7": ["05/05", "02/06"], "8": ["06/05", "03/06"], "9": ["07/05", "05/06"], "0": ["08/05", "08/06"]};
+  var bs=document.querySelectorAll('.consulta button'), r=document.getElementById('resultado');
+  bs.forEach(function(b){b.onclick=function(){
+    bs.forEach(function(x){x.setAttribute('aria-pressed','false')}); b.setAttribute('aria-pressed','true');
+    var n=b.textContent, a=acima[n], m=ate[n];
+    r.innerHTML='<strong>Final '+n+'</strong><br>Até 1 salário mínimo: abril em '+m[0]+' e maio em '+m[1]+'<br>Acima de 1 salário mínimo: abril em '+a[0]+' e maio em '+a[1];
+  }});
+
+  var busca=document.getElementById('busca'), itens=document.querySelectorAll('#lista-convenios li');
+  function norm(s){return s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()}
+  busca.oninput=function(){var q=norm(busca.value);itens.forEach(function(li){li.style.display=norm(li.textContent).indexOf(q)>-1?'':'none'})};
+})();
+</script>
+</body>
+</html>
